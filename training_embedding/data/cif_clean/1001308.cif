@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Ge2N2O
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.30600000
+_cell_length_b   5.74200000
+_cell_length_c   5.09700000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ge2N2O
+_chemical_formula_sum   'Ge8 N8 O4'
+_cell_volume   272.35846004
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ge4+  4.0
+  N3-  -3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge4+  Ge1  1  0.17600000  0.14900000  0.34300000  1.0
+  Ge4+  Ge1  1  0.82400000  0.14900000  0.34300000  1.0
+  Ge4+  Ge1  1  0.82400000  0.85100000  0.84300000  1.0
+  Ge4+  Ge1  1  0.17600000  0.85100000  0.84300000  1.0
+  Ge4+  Ge1  1  0.67600000  0.64900000  0.34300000  1.0
+  Ge4+  Ge1  1  0.32400000  0.64900000  0.34300000  1.0
+  Ge4+  Ge1  1  0.32400000  0.35100000  0.84300000  1.0
+  Ge4+  Ge1  1  0.67600000  0.35100000  0.84300000  1.0
+  N3-  N1  1  0.20400000  0.13800000  0.68600000  1.0
+  N3-  N1  1  0.79600000  0.13800000  0.68600000  1.0
+  N3-  N1  1  0.79600000  0.86200000  0.18600000  1.0
+  N3-  N1  1  0.20400000  0.86200000  0.18600000  1.0
+  N3-  N1  1  0.70400000  0.63800000  0.68600000  1.0
+  N3-  N1  1  0.29600000  0.63800000  0.68600000  1.0
+  N3-  N1  1  0.29600000  0.36200000  0.18600000  1.0
+  N3-  N1  1  0.70400000  0.36200000  0.18600000  1.0
+  O2-  O1  1  0.00000000  0.26200000  0.23000000  1.0
+  O2-  O1  1  0.00000000  0.73800000  0.73000000  1.0
+  O2-  O1  1  0.50000000  0.76200000  0.23000000  1.0
+  O2-  O1  1  0.50000000  0.23800000  0.73000000  1.0

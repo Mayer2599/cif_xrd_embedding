@@ -1,0 +1,4 @@
+file,wavelength_preset,custom_wavelength,target,target_source,target_rank,target_rank_display,top1_cif,top1_score,status,note,output_dir,file_path,hit@1,hit@3,hit@5,hit@10
+sample.dat,CuKa,,1008974.cif,infer_formula,,>10,1008971.cif,0.5802540591455687,ok,,C:\Users\COMPUTER\Documents\AI_XRD_APP\result\module2\batch_benchmark_cuka_20260323_083046\sample_20260323_083056,result\\module3\\sample__structure\sample.dat,0,0,0,0
+sample.xy,CuKa,,1008974.cif,infer_formula,,>10,1011032.cif,0.838276592250078,ok,,C:\Users\COMPUTER\Documents\AI_XRD_APP\result\module2\batch_benchmark_cuka_20260323_083046\sample_20260323_083057,result\\module3\\sample__structure\sample.xy,0,0,0,0
+summary.txt,CuKa,,1011160.cif,infer_formula,,-,,0.0,error,Format XRD tidak valid atau jumlah titik data terlalu sedikit.,,result\\module3\\sample__structure\summary.txt,0,0,0,0

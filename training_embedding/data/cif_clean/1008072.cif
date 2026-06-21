@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_MnCoP
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.94700000
+_cell_length_b   3.50400000
+_cell_length_c   6.72600000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MnCoP
+_chemical_formula_sum   'Mn4 Co4 P4'
+_cell_volume   140.15832509
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Mn0+  0.0
+  Co0+  0.0
+  P0+  0.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn0+  Mn1  1  0.02777000  0.25000000  0.83118000  1.0
+  Mn0+  Mn1  1  0.52777000  0.25000000  0.66882000  1.0
+  Mn0+  Mn1  1  0.97223000  0.75000000  0.16882000  1.0
+  Mn0+  Mn1  1  0.47223000  0.75000000  0.33118000  1.0
+  Co0+  Co1  1  0.14249000  0.25000000  0.43558000  1.0
+  Co0+  Co1  1  0.64249000  0.25000000  0.06442000  1.0
+  Co0+  Co1  1  0.85751000  0.75000000  0.56442000  1.0
+  Co0+  Co1  1  0.35751000  0.75000000  0.93558000  1.0
+  P0+  P1  1  0.76751000  0.25000000  0.37393000  1.0
+  P0+  P1  1  0.26751000  0.25000000  0.12607000  1.0
+  P0+  P1  1  0.23249000  0.75000000  0.62607000  1.0
+  P0+  P1  1  0.73249000  0.75000000  0.87393000  1.0

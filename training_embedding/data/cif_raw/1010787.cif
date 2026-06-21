@@ -1,0 +1,38 @@
+#------------------------------------------------------------------------------
+#$Date: 2022-09-25 22:10:12 +0300 (Sun, 25 Sep 2022) $
+#$Revision: 278158 $
+#$URL: file:///home/coder/svn-repositories/_RELOADED_COD/cod-reloaded/cif/1/01/07/1010787.cif $
+#------------------------------------------------------------------------------
+#
+# This file is available in the Crystallography Open Database (COD),
+# http://www.crystallography.net/
+#
+# All data on this site have been placed in the public domain by the
+# contributors.
+#
+data_1010787
+loop_
+_publ_author_name
+'Wouters, J'
+_publ_section_title
+;
+Proefondervindelijk onerzoek der moleculestructur von silicochloroform
+en siliciumbromotrichloride
+;
+_journal_coden_ASTM              WNTJAF
+_journal_name_full               'Wis-en Natuurkundig Tijdschrift'
+_journal_page_first              231
+_journal_page_last               250
+_journal_volume                  8
+_journal_year                    1937
+_chemical_formula_structural     'H Si Cl3'
+_chemical_formula_sum            'Cl3 H Si'
+_chemical_name_systematic        Trichlorosilane
+_cod_original_formula_sum        'H Cl3 Si'
+_cod_database_code               1010787
+loop_
+_atom_site_label
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+? ? ? ?

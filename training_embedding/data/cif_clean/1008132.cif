@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_UCoO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.49700000
+_cell_length_b   6.95200000
+_cell_length_c   6.49700000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   UCoO4
+_chemical_formula_sum   'U4 Co4 O16'
+_cell_volume   293.45093457
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  U6+  6.0
+  Co2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  U6+  U1  1  0.00000000  0.25000000  0.02500000  1.0
+  U6+  U1  1  0.00000000  0.75000000  0.97500000  1.0
+  U6+  U1  1  0.50000000  0.75000000  0.52500000  1.0
+  U6+  U1  1  0.50000000  0.25000000  0.47500000  1.0
+  Co2+  Co1  1  0.00000000  0.00000000  0.50000000  1.0
+  Co2+  Co1  1  0.00000000  0.50000000  0.50000000  1.0
+  Co2+  Co1  1  0.50000000  0.50000000  0.00000000  1.0
+  Co2+  Co1  1  0.50000000  0.00000000  0.00000000  1.0
+  O2-  O1  1  0.29600000  0.25000000  0.03300000  1.0
+  O2-  O1  1  0.29600000  0.75000000  0.96700000  1.0
+  O2-  O1  1  0.70400000  0.75000000  0.96700000  1.0
+  O2-  O1  1  0.70400000  0.25000000  0.03300000  1.0
+  O2-  O1  1  0.79600000  0.75000000  0.53300000  1.0
+  O2-  O1  1  0.79600000  0.25000000  0.46700000  1.0
+  O2-  O1  1  0.20400000  0.25000000  0.46700000  1.0
+  O2-  O1  1  0.20400000  0.75000000  0.53300000  1.0
+  O2-  O2  1  0.00000000  0.98400000  0.20100000  1.0
+  O2-  O2  1  0.00000000  0.01600000  0.79900000  1.0
+  O2-  O2  1  0.00000000  0.48400000  0.79900000  1.0
+  O2-  O2  1  0.00000000  0.51600000  0.20100000  1.0
+  O2-  O2  1  0.50000000  0.48400000  0.70100000  1.0
+  O2-  O2  1  0.50000000  0.51600000  0.29900000  1.0
+  O2-  O2  1  0.50000000  0.98400000  0.29900000  1.0
+  O2-  O2  1  0.50000000  0.01600000  0.70100000  1.0

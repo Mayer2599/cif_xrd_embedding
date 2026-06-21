@@ -1,0 +1,6 @@
+rank,cif,score,formula,spacegroup,crystal_system
+1,1001544.cif,0.7752625779989535,AgMo3P3O16,P-1,triclinic
+2,1001678.cif,0.7571972455115055,W18O49,P2/m,monoclinic
+3,1001225.cif,0.7314779377176258,Rb0.88P4W14O50,P2/c,monoclinic
+4,1001272.cif,0.7075614452452448,Na1.7P4W12O44,P2_1/c,monoclinic
+5,1001335.cif,0.6684021929222255,PW3O11,P2_12_12_1,orthorhombic

@@ -1,0 +1,38 @@
+{
+  "batch_dir": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\output\\module2_smoke_batch_mode",
+  "benchmark_dir": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\result\\module2_smoke_batch_crka\\batch_benchmark_crka_20260331_180525",
+  "target_map_file": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\output\\module2_smoke_batch_mode\\target_map.csv",
+  "wavelength_preset": "CrKa",
+  "custom_wavelength": null,
+  "auto_detect_wavelength": false,
+  "top_k_requested": 10,
+  "top_k_evaluated": 10,
+  "hit_k_values": [
+    1,
+    3,
+    5
+  ],
+  "total_files": 3,
+  "successful_files": 2,
+  "error_files": 1,
+  "missing_target_files": 0,
+  "evaluated_files": 2,
+  "found_target_files": 0,
+  "target_found_rate": 0.0,
+  "mean_target_rank": null,
+  "median_target_rank": null,
+  "hit_at_k": {
+    "1": {
+      "count": 0,
+      "rate": 0.0
+    },
+    "3": {
+      "count": 0,
+      "rate": 0.0
+    },
+    "5": {
+      "count": 0,
+      "rate": 0.0
+    }
+  }
+}

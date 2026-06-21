@@ -1,0 +1,52 @@
+#------------------------------------------------------------------------------
+#$Date: 2022-09-25 22:10:12 +0300 (Sun, 25 Sep 2022) $
+#$Revision: 278158 $
+#$URL: file:///home/coder/svn-repositories/_RELOADED_COD/cod-reloaded/cif/1/01/06/1010696.cif $
+#------------------------------------------------------------------------------
+#
+# This file is available in the Crystallography Open Database (COD),
+# http://www.crystallography.net/
+#
+# All data on this site have been placed in the public domain by the
+# contributors.
+#
+data_1010696
+loop_
+_publ_author_name
+'Ketelaar, J. A. A.'
+_publ_section_title
+;
+Die Kristallstruktur von K-, Rb-, Cs- und Tl-Silicofluorid und von Li
+Mn O~4~ (H~2~ O)~3~
+;
+_journal_coden_ASTM              ZEKGAX
+_journal_name_full
+;
+Zeitschrift fuer Kristallographie, Kristallgeometrie, Kristallphysik,
+Kristallchemie (-144,1977)
+;
+_journal_page_first              155
+_journal_page_last               156
+_journal_paper_doi               10.1524/zkri.1935.92.1.155
+_journal_volume                  92
+_journal_year                    1935
+_chemical_formula_structural     '(N H4)2 Si F6'
+_chemical_formula_sum            'F6 H8 N2 Si'
+_chemical_name_systematic        'Ammonium hexafluorosilicate'
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_formula_units_Z            1
+_cell_length_a                   8.337(7)
+_cell_length_b                   8.337
+_cell_length_c                   8.337
+_cell_volume                     579.5
+_cod_duplicate_entry             8104113
+_cod_original_formula_sum        'H8 F6 N2 Si'
+_cod_database_code               1010696
+loop_
+_atom_site_label
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+? ? ? ?

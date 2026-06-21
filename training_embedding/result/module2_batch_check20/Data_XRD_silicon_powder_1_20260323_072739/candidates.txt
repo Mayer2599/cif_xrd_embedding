@@ -1,0 +1,33 @@
+XRD file: c:\Users\COMPUTER\Documents\data_xrd\1a.Eksperimental\Data XRD silicon powder (1).xy
+Wavelength preset: CuKa
+Custom wavelength: -
+Grid: 5.0-90.0 (points=1000)
+Shift correction bins: 0 (score=0.4875)
+Detected peaks: 7
+Use fingerprint: 1
+Use embedding: 1
+Rerank pool size: 2670
+Alpha (XRD vs Embedding): 0.7
+
+Top candidates
+Rank CIF Score Formula SpaceGroup CrystalSystem
+1 1010991.cif 0.681670 CuCl F-43m cubic
+2 1011151.cif 0.668323 FeCu2SnS4 I-42m tetragonal
+3 1000043.cif 0.632071 CaF2 Fm-3m cubic
+4 1011233.cif 0.631108 Zn2.64Fe1.36S4 F-43m cubic
+5 1011301.cif 0.621709 AlP F-43m cubic
+6 1011232.cif 0.621633 Zn2.92Fe1.08S4 F-43m cubic
+7 1010589.cif 0.617154 Sm2O3 I2_13 cubic
+8 1011287.cif 0.616876 Eu2O3 I2_13 cubic
+9 1010340.cif 0.616799 Sm2O3 I2_13 cubic
+10 1010339.cif 0.616518 Eu2O3 I2_13 cubic
+11 1008194.cif 0.615526 Y4CdMo3O16 Pn-3n cubic
+12 custom_Si_diamond.cif 0.615273 Si Fd-3m cubic
+13 1011288.cif 0.615245 Gd2O3 I2_13 cubic
+14 1010338.cif 0.613037 Gd2O3 I2_13 cubic
+15 1011289.cif 0.603210 Tb2O3 I2_13 cubic
+16 1001651.cif 0.603019 La3NbO7 Pnma orthorhombic
+17 1010337.cif 0.600041 Tb2O3 I2_13 cubic
+18 1005035.cif 0.596487 Ba9(NbN6)2 P-1 triclinic
+19 1008148.cif 0.592321 CoSi2 Fm-3m cubic
+20 1008430.cif 0.590200 Cs5SiAs3 Pnma orthorhombic

@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_Gd7.656S8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.45400000
+_cell_length_b   5.80980000
+_cell_length_c   21.46100000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Gd7.656S8
+_chemical_formula_sum   'Gd7.656 S8'
+_cell_volume   680.02717848
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Gd2.09+  2.09
+  S2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Gd2.09+  Gd1  1  0.00000000  0.16310000  0.17048000  0.957
+  Gd2.09+  Gd1  1  0.00000000  0.83690000  0.82952000  0.957
+  Gd2.09+  Gd1  1  0.00000000  0.33690000  0.67048000  0.957
+  Gd2.09+  Gd1  1  0.00000000  0.66310000  0.32952000  0.957
+  Gd2.09+  Gd1  1  0.50000000  0.66310000  0.17048000  0.957
+  Gd2.09+  Gd1  1  0.50000000  0.33690000  0.82952000  0.957
+  Gd2.09+  Gd1  1  0.50000000  0.83690000  0.67048000  0.957
+  Gd2.09+  Gd1  1  0.50000000  0.16310000  0.32952000  0.957
+  S2-  S1  1  0.50000000  0.16100000  0.19980000  1.0
+  S2-  S1  1  0.50000000  0.83900000  0.80020000  1.0
+  S2-  S1  1  0.50000000  0.33900000  0.69980000  1.0
+  S2-  S1  1  0.50000000  0.66100000  0.30020000  1.0
+  S2-  S1  1  0.00000000  0.66100000  0.19980000  1.0
+  S2-  S1  1  0.00000000  0.33900000  0.80020000  1.0
+  S2-  S1  1  0.00000000  0.83900000  0.69980000  1.0
+  S2-  S1  1  0.00000000  0.16100000  0.30020000  1.0

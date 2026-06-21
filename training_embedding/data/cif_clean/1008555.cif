@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_Ba1Ca0.49La1.51Cu2.8Pt0.2O6.476
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.89100000
+_cell_length_b   3.89100000
+_cell_length_c   11.67500000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba1Ca0.49La1.51Cu2.8Pt0.2O6.476
+_chemical_formula_sum   'Ba1 Ca0.49 La1.51 Cu2.8 Pt0.2 O6.476'
+_cell_volume   176.75811068
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Ca2+  2.0
+  La3+  3.0
+  Cu1.80+  1.804
+  Pt2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ca2  1  0.50000000  0.50000000  0.18400000  0.5
+  Ca2+  Ca2  1  0.50000000  0.50000000  0.18400000  0.12
+  La3+  Ca2  1  0.50000000  0.50000000  0.18400000  0.38
+  Ba2+  Ca2  1  0.50000000  0.50000000  0.81600000  0.5
+  Ca2+  Ca2  1  0.50000000  0.50000000  0.81600000  0.12
+  La3+  Ca2  1  0.50000000  0.50000000  0.81600000  0.38
+  Ca2+  La1  1  0.50000000  0.50000000  0.50000000  0.25
+  La3+  La1  1  0.50000000  0.50000000  0.50000000  0.75
+  Cu1.80+  Pt2  1  0.00000000  0.00000000  0.35000000  0.95
+  Pt2+  Pt2  1  0.00000000  0.00000000  0.35000000  0.05
+  Cu1.80+  Pt2  1  0.00000000  0.00000000  0.65000000  0.95
+  Pt2+  Pt2  1  0.00000000  0.00000000  0.65000000  0.05
+  Cu1.80+  Pt1  1  0.00000000  0.00000000  0.00000000  0.9
+  Pt2+  Pt1  1  0.00000000  0.00000000  0.00000000  0.1
+  O2-  O2  1  0.00000000  0.50000000  0.36500000  1.0
+  O2-  O2  1  0.50000000  0.00000000  0.36500000  1.0
+  O2-  O2  1  0.00000000  0.50000000  0.63500000  1.0
+  O2-  O2  1  0.50000000  0.00000000  0.63500000  1.0
+  O2-  O3  1  0.00000000  0.50000000  0.00000000  0.348
+  O2-  O3  1  0.50000000  0.00000000  0.00000000  0.348
+  O2-  O1  1  0.00000000  0.00000000  0.16300000  0.89
+  O2-  O1  1  0.00000000  0.00000000  0.83700000  0.89

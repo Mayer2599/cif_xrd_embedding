@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Ta0.9999Bi1W2.0001O10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.42000000
+_cell_length_b   7.42000000
+_cell_length_c   3.88100000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ta0.9999Bi1W2.0001O10
+_chemical_formula_sum   'Ta0.9999 Bi1 W2.0001 O10'
+_cell_volume   185.04701548
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ta3+  3.0
+  Bi5+  5.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi5+  Bi1  1  0.00000000  0.00000000  0.50000000  1.0
+  Ta3+  W1  1  0.49000000  0.00000000  0.50000000  0.3333
+  W6+  W1  1  0.49000000  0.00000000  0.50000000  0.6667
+  Ta3+  W1  1  0.00000000  0.49000000  0.50000000  0.3333
+  W6+  W1  1  0.00000000  0.49000000  0.50000000  0.6667
+  Ta3+  W1  1  0.51000000  0.51000000  0.50000000  0.3333
+  W6+  W1  1  0.51000000  0.51000000  0.50000000  0.6667
+  O2-  O1  1  0.00000000  0.00000000  0.00000000  1.0
+  O2-  O2  1  0.50000000  0.00000000  0.00000000  1.0
+  O2-  O2  1  0.00000000  0.50000000  0.00000000  1.0
+  O2-  O2  1  0.50000000  0.50000000  0.00000000  1.0
+  O2-  O3  1  0.40000000  0.21000000  0.50000000  1.0
+  O2-  O3  1  0.79000000  0.19000000  0.50000000  1.0
+  O2-  O3  1  0.81000000  0.60000000  0.50000000  1.0
+  O2-  O3  1  0.21000000  0.40000000  0.50000000  1.0
+  O2-  O3  1  0.19000000  0.79000000  0.50000000  1.0
+  O2-  O3  1  0.60000000  0.81000000  0.50000000  1.0

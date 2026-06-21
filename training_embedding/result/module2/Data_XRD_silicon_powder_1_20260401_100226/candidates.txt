@@ -1,0 +1,37 @@
+XRD file: C:/Users/COMPUTER/Documents/data_xrd/1a.Eksperimental/Data XRD silicon powder (1).xy
+Wavelength preset: CuKa
+Custom wavelength: -
+Grid: 5.0-90.0 (points=1000)
+Shift correction bins: 0 (score=0.4874)
+Detected peaks: 7
+Use fingerprint: 1
+Use embedding: 0
+Peak tol effective: 0.1200
+Peak min_match effective: 4
+Peak weight effective: 1.0000
+Rerank pool size: 3934
+Alpha requested (XRD vs Embedding): 0.5
+Alpha effective (XRD vs Embedding): 0.5
+
+Top candidates
+Rank CIF Score Formula SpaceGroup CrystalSystem
+1 1010991.cif 0.666667 CuCl F-43m cubic
+2 custom_Si_diamond.cif 0.615385 Si Fd-3m cubic
+3 1011301.cif 0.615385 AlP F-43m cubic
+4 1011233.cif 0.615385 Zn2.64Fe1.36S4 F-43m cubic
+5 1011232.cif 0.615385 Zn2.92Fe1.08S4 F-43m cubic
+6 1000043.cif 0.615385 CaF2 Fm-3m cubic
+7 1010339.cif 0.545455 Eu2O3 I2_13 cubic
+8 1010338.cif 0.545455 Gd2O3 I2_13 cubic
+9 1011288.cif 0.545455 Gd2O3 I2_13 cubic
+10 1010589.cif 0.545455 Sm2O3 I2_13 cubic
+11 1011287.cif 0.545455 Eu2O3 I2_13 cubic
+12 1010340.cif 0.545455 Sm2O3 I2_13 cubic
+13 1010337.cif 0.545455 Tb2O3 I2_13 cubic
+14 1011289.cif 0.545455 Tb2O3 I2_13 cubic
+15 1011363.cif 0.533333 LiBr Fm-3m cubic
+16 1010387.cif 0.533333 HCl Fm-3m cubic
+17 1001073.cif 0.533333 Nd5Mo3O16 Pn-3n cubic
+18 1011362.cif 0.533333 BaO Fm-3m cubic
+19 1010656.cif 0.500000 U4S3 Pm-3m cubic
+20 1008148.cif 0.461538 CoSi2 Fm-3m cubic

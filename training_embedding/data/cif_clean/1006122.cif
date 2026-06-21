@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Dy(CrGe)6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.15880000
+_cell_length_b   5.15880000
+_cell_length_c   8.27730000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Dy(CrGe)6
+_chemical_formula_sum   'Dy1 Cr6 Ge6'
+_cell_volume   190.77291245
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Dy0+  0.0
+  Cr0+  0.0
+  Ge0+  0.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy0+  Dy2  1  0.00000000  0.00000000  0.50000000  0.084
+  Dy0+  Dy1  1  0.00000000  0.00000000  0.00000000  0.916
+  Cr0+  Cr1  1  0.50000000  0.00000000  0.25170000  1.0
+  Cr0+  Cr1  1  0.00000000  0.50000000  0.25170000  1.0
+  Cr0+  Cr1  1  0.50000000  0.50000000  0.25170000  1.0
+  Cr0+  Cr1  1  0.50000000  0.00000000  0.74830000  1.0
+  Cr0+  Cr1  1  0.00000000  0.50000000  0.74830000  1.0
+  Cr0+  Cr1  1  0.50000000  0.50000000  0.74830000  1.0
+  Ge0+  Ge1  1  0.33333333  0.66666667  0.50000000  1.0
+  Ge0+  Ge1  1  0.66666667  0.33333333  0.50000000  1.0
+  Ge0+  Ge2  1  0.33333333  0.66666667  0.00000000  1.0
+  Ge0+  Ge2  1  0.66666667  0.33333333  0.00000000  1.0
+  Ge0+  Ge4  1  0.00000000  0.00000000  0.85960000  0.076
+  Ge0+  Ge4  1  0.00000000  0.00000000  0.14040000  0.076
+  Ge0+  Ge3  1  0.00000000  0.00000000  0.35960000  0.924
+  Ge0+  Ge3  1  0.00000000  0.00000000  0.64040000  0.924

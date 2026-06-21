@@ -1,0 +1,38 @@
+XRD file: C:\Users\COMPUTER\AppData\Local\Temp\tmpl7591kg4.xy
+Wavelength preset: CuKa
+Custom wavelength: -
+Grid: 5.0-90.0 (points=1000)
+Shift correction bins: 0 (score=0.5737)
+Detected peaks: 4
+Use fingerprint: 1
+Use embedding: 1
+Material hint enabled: 0
+Peak tol effective: 0.1200
+Peak min_match effective: 4
+Peak weight effective: 1.0000
+Rerank pool size: 3934
+Alpha requested (XRD vs Embedding): 0.5
+Alpha effective (XRD vs Embedding): 0.3
+
+Top candidates
+Rank CIF Score Formula SpaceGroup CrystalSystem
+1 1001155.cif 0.800000 LiVCoO4 Fd-3m cubic
+2 1006116.cif 0.800000 Fe13.6Ni11.44O32 Fd-3m cubic
+3 1010369.cif 0.800000 Fe3O4 Fd-3m cubic
+4 1010130.cif 0.727273 Zn(FeO2)2 Fd-3m cubic
+5 1001153.cif 0.727273 V(CoO2)2 Fd-3m cubic
+6 1001232.cif 0.666667 Li7.9992Fe12Sb4.0008O32 Fd-3m cubic
+7 1011276.cif 0.666667 Mg2TiO4 Fd-3m cubic
+8 1011032.cif 0.666667 Fe3O4 Fd-3m cubic
+9 1008617.cif 0.615385 Ce8H41.568Ru14.88 Fd-3m cubic
+10 1001100.cif 0.600000 LiTi2O4 Fd-3m cubic
+11 1008597.cif 0.600000 Li6.88Ti16O32 Fd-3m cubic
+12 1008596.cif 0.600000 Li7.12Ti16.0O32 Fd-3m cubic
+13 1011278.cif 0.600000 ZnCr2O4 Fd-3m cubic
+14 1008793.cif 0.600000 Li3Ti8O16 Fd-3m cubic
+15 1011030.cif 0.600000 Cr2NiO4 Fd-3m cubic
+16 1010370.cif 0.600000 Mn3Fe3O8 Fd-3m cubic
+17 1011084.cif 0.600000 Fe3O4 Fd-3m cubic
+18 mp-2767452_AlV2O4.cif 0.578947 AlV2O4 P1 triclinic
+19 1008119.cif 0.545455 Cu1.6Pt0.4O2 P4_2/mmc tetragonal
+20 1006063.cif 0.545455 Mg12.4Fe12.8O32 Fd-3m cubic

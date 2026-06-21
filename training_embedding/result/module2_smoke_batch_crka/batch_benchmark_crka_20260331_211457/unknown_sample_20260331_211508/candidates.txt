@@ -1,0 +1,24 @@
+XRD file: C:\Users\COMPUTER\Documents\AI_XRD_APP\output\module2_smoke_batch_mode_v3\unknown_sample.xy
+Wavelength preset: CrKa
+Custom wavelength: -
+Grid: 5.0-90.0 (points=1000)
+Shift correction bins: 0 (score=0.5148)
+Detected peaks: 4
+Use fingerprint: 1
+Use embedding: 0
+Rerank pool size: 3934
+Alpha requested (XRD vs Embedding): 0.5
+Alpha effective (XRD vs Embedding): 0.5
+
+Top candidates
+Rank CIF Score Formula SpaceGroup CrystalSystem
+1 1010134.cif 0.646485 SiF4 I-43m cubic
+2 1010167.cif 0.639862 Cu3N Pm-3m cubic
+3 mp-2260_FePt.cif 0.583830 FePt P4/mmm tetragonal
+4 mp-949_CoPt.cif 0.579839 CoPt P4/mmm tetragonal
+5 1009010.cif 0.562330 GaAsO4 P3_121 trigonal
+6 1009009.cif 0.562113 GaAsO4 P3_121 trigonal
+7 1009008.cif 0.560319 GaAsO4 P3_121 trigonal
+8 1009007.cif 0.560256 GaAsO4 P3_121 trigonal
+9 1009006.cif 0.559708 GaAsO4 P3_121 trigonal
+10 1009004.cif 0.556921 GaAsO4 P3_121 trigonal

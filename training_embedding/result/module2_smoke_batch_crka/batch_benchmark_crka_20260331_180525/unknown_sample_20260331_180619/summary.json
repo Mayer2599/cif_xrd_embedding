@@ -1,0 +1,29 @@
+{
+  "xrd_file": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\output\\module2_smoke_batch_mode\\unknown_sample.xy",
+  "wavelength_preset": "CrKa",
+  "custom_wavelength": null,
+  "dataset_paths": {
+    "wavelength": 2.2897,
+    "key": "crka",
+    "sim_dir": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\data\\xrd_simulated_crka",
+    "fingerprint_file": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\data\\xrd_fingerprint_crka.json",
+    "embedding_dir": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\data\\embeddings_crka",
+    "model_path": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\models\\xrd_embedding_model_crka.pth",
+    "embed_db": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\data\\embeddings_crka\\embedding_database.npy",
+    "embed_labels": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\data\\embeddings_crka\\embedding_labels.npy"
+  },
+  "shift_bins": 0,
+  "shift_score": 0.5148429353443392,
+  "detected_peaks": 4,
+  "rerank_pool_size": 3934,
+  "use_fingerprint": true,
+  "use_embedding": false,
+  "alpha": 0.5,
+  "alpha_effective": 0.5,
+  "output_dir": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\result\\module2_smoke_batch_crka\\batch_benchmark_crka_20260331_180525\\unknown_sample_20260331_180619",
+  "top_k": 10,
+  "copy_candidates": false,
+  "candidates_csv": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\result\\module2_smoke_batch_crka\\batch_benchmark_crka_20260331_180525\\unknown_sample_20260331_180619\\candidates.csv",
+  "candidates_txt": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\result\\module2_smoke_batch_crka\\batch_benchmark_crka_20260331_180525\\unknown_sample_20260331_180619\\candidates.txt",
+  "processed_csv": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\result\\module2_smoke_batch_crka\\batch_benchmark_crka_20260331_180525\\unknown_sample_20260331_180619\\processed_xrd.csv"
+}

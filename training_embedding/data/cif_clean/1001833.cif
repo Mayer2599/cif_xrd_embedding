@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_MoPO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.75800000
+_cell_length_b   6.33900000
+_cell_length_c   7.05400000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   110.13000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MoPO7
+_chemical_formula_sum   'Mo2 P2 O14'
+_cell_volume   283.72675711
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Mo6+  6.0
+  P5+  5.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mo6+  Mo1  1  0.27780000  0.25000000  0.17480000  1.0
+  Mo6+  Mo1  1  0.72220000  0.75000000  0.82520000  1.0
+  P5+  P1  1  0.34240000  0.75000000  0.33480000  1.0
+  P5+  P1  1  0.65760000  0.25000000  0.66520000  1.0
+  O2-  O1  1  0.04600000  0.25000000  0.21400000  1.0
+  O2-  O1  1  0.95400000  0.75000000  0.78600000  1.0
+  O2-  O2  1  0.19700000  0.25000000  0.91500000  1.0
+  O2-  O2  1  0.80300000  0.75000000  0.08500000  1.0
+  O2-  O3  1  0.32500000  0.56160000  0.19720000  1.0
+  O2-  O3  1  0.67500000  0.06160000  0.80280000  1.0
+  O2-  O3  1  0.67500000  0.43840000  0.80280000  1.0
+  O2-  O3  1  0.32500000  0.93840000  0.19720000  1.0
+  O2-  O4  1  0.46300000  0.25000000  0.48400000  1.0
+  O2-  O4  1  0.53700000  0.75000000  0.51600000  1.0
+  O2-  O5  1  0.61000000  0.25000000  0.16600000  1.0
+  O2-  O5  1  0.39000000  0.75000000  0.83400000  1.0
+  O2-  O6  1  0.15300000  0.75000000  0.41600000  1.0
+  O2-  O6  1  0.84700000  0.25000000  0.58400000  1.0

@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_Ba2Zn2ClF7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.70000000
+_cell_length_b   5.80100000
+_cell_length_c   8.93900000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   106.85000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2Zn2ClF7
+_chemical_formula_sum   'Ba4 Zn4 Cl2 F14'
+_cell_volume   382.14204800
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Zn2+  2.0
+  Cl-  -1.0
+  F-  -1.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba1  1  0.33170000  0.25000000  0.58710000  1.0
+  Ba2+  Ba1  1  0.66830000  0.75000000  0.41290000  1.0
+  Ba2+  Ba2  1  0.30470000  0.25000000  0.07500000  1.0
+  Ba2+  Ba2  1  0.69530000  0.75000000  0.92500000  1.0
+  Zn2+  Zn1  1  0.82740000  0.25000000  0.73540000  1.0
+  Zn2+  Zn1  1  0.17260000  0.75000000  0.26460000  1.0
+  Zn2+  Zn2  1  0.81840000  0.25000000  0.17320000  1.0
+  Zn2+  Zn2  1  0.18160000  0.75000000  0.82680000  1.0
+  Cl-  Cl1  1  0.88250000  0.25000000  0.47010000  1.0
+  Cl-  Cl1  1  0.11750000  0.75000000  0.52990000  1.0
+  F-  F1  1  0.63020000  0.00720000  0.16080000  1.0
+  F-  F1  1  0.36980000  0.50720000  0.83920000  1.0
+  F-  F1  1  0.36980000  0.99280000  0.83920000  1.0
+  F-  F1  1  0.63020000  0.49280000  0.16080000  1.0
+  F-  F2  1  0.00520000  0.00020000  0.82740000  1.0
+  F-  F2  1  0.99480000  0.50020000  0.17260000  1.0
+  F-  F2  1  0.99480000  0.99980000  0.17260000  1.0
+  F-  F2  1  0.00520000  0.49980000  0.82740000  1.0
+  F-  F3  1  0.63970000  0.00280000  0.65520000  1.0
+  F-  F3  1  0.36030000  0.50280000  0.34480000  1.0
+  F-  F3  1  0.36030000  0.99720000  0.34480000  1.0
+  F-  F3  1  0.63970000  0.49720000  0.65520000  1.0
+  F-  F4  1  0.74730000  0.25000000  0.93460000  1.0
+  F-  F4  1  0.25270000  0.75000000  0.06540000  1.0

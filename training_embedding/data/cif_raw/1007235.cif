@@ -1,0 +1,179 @@
+#------------------------------------------------------------------------------
+#$Date: 2025-08-18 15:21:50 +0300 (Mon, 18 Aug 2025) $
+#$Revision: 301771 $
+#$URL: file:///home/coder/svn-repositories/_RELOADED_COD/cod-reloaded/cif/1/00/72/1007235.cif $
+#------------------------------------------------------------------------------
+#
+# This file is available in the Crystallography Open Database (COD),
+# http://www.crystallography.net/
+#
+# All data on this site have been placed in the public domain by the
+# contributors.
+#
+data_1007235
+loop_
+_publ_author_name
+'Cohen-Addad, C'
+'Ducros, P'
+'Durif, A'
+'Bertaut, E F'
+'Delapalme, A'
+_publ_section_title
+;
+Determination de la position des atomes d'hydrogene dans l'hydrogrinat
+Al2 O3, (Ca O)3 (H2 O)6 par resonance magnetique nucleaire et
+diffraction neutronique
+;
+_journal_coden_ASTM              JOPQAG
+_journal_name_full               'Journal de Physique (Paris)'
+_journal_page_first              478
+_journal_page_last               483
+_journal_paper_doi               10.1051/jphys:01964002505047800
+_journal_volume                  25
+_journal_year                    1964
+_chemical_compound_source        synthetic
+_chemical_formula_structural     'Al2 O3 (Ca O)3 (H2 O)6'
+_chemical_formula_sum            'Al2 Ca3 H12 O12'
+_chemical_name_mineral           Hydrogarnet
+_chemical_name_systematic        'Dialuminium tricalcium oxide hexahydrate'
+_space_group_IT_number           230
+_symmetry_cell_setting           cubic
+_symmetry_Int_Tables_number      230
+_symmetry_space_group_name_Hall  '-I 4bd 2c 3'
+_symmetry_space_group_name_H-M   'I a -3 d'
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_formula_units_Z            8
+_cell_length_a                   12.57
+_cell_length_b                   12.57
+_cell_length_c                   12.57
+_cell_volume                     1986.1
+_refine_ls_R_factor_all          0.13
+_cod_original_formula_sum        'H12 Al2 Ca3 O12'
+_cod_database_code               1007235
+loop_
+_symmetry_equiv_pos_as_xyz
+x,y,z
+1/2+x,1/2-y,-z
+-x,1/2+y,1/2-z
+1/2-x,-y,1/2+z
+y,z,x
+1/2-y,-z,1/2+x
+1/2+y,1/2-z,-x
+-y,1/2+z,1/2-x
+z,x,y
+-z,1/2+x,1/2-y
+1/2-z,-x,1/2+y
+1/2+z,1/2-x,-y
+-x,-y,-z
+1/2-x,1/2+y,z
+x,1/2-y,1/2+z
+1/2+x,y,1/2-z
+-y,-z,-x
+1/2+y,z,1/2-x
+1/2-y,1/2+z,x
+y,1/2-z,1/2+x
+-z,-x,-y
+z,1/2-x,1/2+y
+1/2+z,x,1/2-y
+1/2-z,1/2+x,y
+1/4+x,1/4+z,1/4+y
+3/4+x,1/4-z,3/4-y
+1/4-x,3/4-z,3/4+y
+3/4-x,3/4+z,1/4-y
+1/4+y,1/4+x,1/4+z
+3/4-y,3/4+x,1/4-z
+3/4+y,1/4-x,3/4-z
+1/4-y,3/4-x,3/4+z
+1/4+z,1/4+y,1/4+x
+1/4-z,3/4-y,3/4+x
+3/4-z,3/4+y,1/4-x
+3/4+z,1/4-y,3/4-x
+1/4-x,1/4-z,1/4-y
+3/4-x,1/4+z,3/4+y
+1/4+x,3/4+z,3/4-y
+3/4+x,3/4-z,1/4+y
+1/4-y,1/4-x,1/4-z
+3/4+y,3/4-x,1/4+z
+3/4-y,1/4+x,3/4+z
+1/4+y,3/4+x,3/4-z
+1/4-z,1/4-y,1/4-x
+1/4+z,3/4+y,3/4-x
+3/4+z,3/4-y,1/4+x
+3/4-z,1/4+y,3/4+x
+1/2+x,1/2+y,1/2+z
+x,-y,1/2-z
+1/2-x,y,-z
+-x,1/2-y,z
+1/2+y,1/2+z,1/2+x
+-y,1/2-z,x
+y,-z,1/2-x
+1/2-y,z,-x
+1/2+z,1/2+x,1/2+y
+1/2-z,x,-y
+-z,1/2-x,y
+z,-x,1/2-y
+1/2-x,1/2-y,1/2-z
+-x,y,1/2+z
+1/2+x,-y,z
+x,1/2+y,-z
+1/2-y,1/2-z,1/2-x
+y,1/2+z,-x
+-y,z,1/2+x
+1/2+y,-z,x
+1/2-z,1/2-x,1/2-y
+1/2+z,-x,y
+z,1/2+x,-y
+-z,x,1/2+y
+3/4+x,3/4+z,3/4+y
+1/4+x,3/4-z,1/4-y
+3/4-x,1/4-z,1/4+y
+1/4-x,1/4+z,3/4-y
+3/4+y,3/4+x,3/4+z
+1/4-y,1/4+x,3/4-z
+1/4+y,3/4-x,1/4-z
+3/4-y,1/4-x,1/4+z
+3/4+z,3/4+y,3/4+x
+3/4-z,1/4-y,1/4+x
+1/4-z,1/4+y,3/4-x
+1/4+z,3/4-y,1/4-x
+3/4-x,3/4-z,3/4-y
+1/4-x,3/4+z,1/4+y
+3/4+x,1/4+z,1/4-y
+1/4+x,1/4-z,3/4+y
+3/4-y,3/4-x,3/4-z
+1/4+y,1/4-x,3/4+z
+1/4-y,3/4+x,1/4+z
+3/4+y,1/4+x,1/4-z
+3/4-z,3/4-y,3/4-x
+3/4+z,1/4+y,1/4-x
+1/4+z,1/4-y,3/4+x
+1/4-z,3/4+y,1/4+x
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_attached_hydrogens
+_atom_site_calc_flag
+Al1 Al3+ 16 a 0. 0. 0. 1. 0 d
+Ca1 Ca2+ 24 c 0.125 0. 0.25 1. 0 d
+O1 O2- 96 h 0.024(2) 0.054(2) 0.636(2) 1. 0 d
+H1 H1+ 96 h 0.142(2) 0.081(2) 0.806(2) 1. 0 d
+loop_
+_atom_type_symbol
+_atom_type_oxidation_number
+Al3+ 3.000
+Ca2+ 2.000
+O2- -2.000
+H1+ 1.000
+loop_
+_cod_related_entry_id
+_cod_related_entry_database
+_cod_related_entry_code
+1 PubChem 139036451

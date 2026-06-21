@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_KAlF4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.34030000
+_cell_length_b   7.23700000
+_cell_length_c   6.40700000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   106.80100000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KAlF4
+_chemical_formula_sum   'K4 Al4 F16'
+_cell_volume   325.82298810
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  K+  1.0
+  Al3+  3.0
+  F-  -1.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K+  K1  1  0.13100000  0.25000000  0.54100000  1.0
+  K+  K1  1  0.86900000  0.75000000  0.45900000  1.0
+  K+  K2  1  0.63300000  0.25000000  0.54400000  1.0
+  K+  K2  1  0.36700000  0.75000000  0.45600000  1.0
+  Al3+  Al1  1  0.00000000  0.00000000  0.00000000  1.0
+  Al3+  Al1  1  0.00000000  0.50000000  0.00000000  1.0
+  Al3+  Al2  1  0.50000000  0.00000000  0.00000000  1.0
+  Al3+  Al2  1  0.50000000  0.50000000  0.00000000  1.0
+  F-  F1  1  0.25810000  0.97950000  0.00770000  1.0
+  F-  F1  1  0.74190000  0.47950000  0.99230000  1.0
+  F-  F1  1  0.74190000  0.02050000  0.99230000  1.0
+  F-  F1  1  0.25810000  0.52050000  0.00770000  1.0
+  F-  F2  1  0.02900000  0.25000000  0.05100000  1.0
+  F-  F2  1  0.97100000  0.75000000  0.94900000  1.0
+  F-  F3  1  0.48740000  0.25000000  0.04400000  1.0
+  F-  F3  1  0.51260000  0.75000000  0.95600000  1.0
+  F-  F4  1  0.07120000  0.96300000  0.28360000  1.0
+  F-  F4  1  0.92880000  0.46300000  0.71640000  1.0
+  F-  F4  1  0.92880000  0.03700000  0.71640000  1.0
+  F-  F4  1  0.07120000  0.53700000  0.28360000  1.0
+  F-  F5  1  0.57380000  0.96390000  0.28400000  1.0
+  F-  F5  1  0.42620000  0.46390000  0.71600000  1.0
+  F-  F5  1  0.42620000  0.03610000  0.71600000  1.0
+  F-  F5  1  0.57380000  0.53610000  0.28400000  1.0

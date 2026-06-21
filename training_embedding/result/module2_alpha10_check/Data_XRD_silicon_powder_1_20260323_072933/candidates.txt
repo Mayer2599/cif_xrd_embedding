@@ -1,0 +1,23 @@
+XRD file: c:\Users\COMPUTER\Documents\data_xrd\1a.Eksperimental\Data XRD silicon powder (1).xy
+Wavelength preset: CuKa
+Custom wavelength: -
+Grid: 5.0-90.0 (points=1000)
+Shift correction bins: 0 (score=0.4875)
+Detected peaks: 7
+Use fingerprint: 1
+Use embedding: 1
+Rerank pool size: 3934
+Alpha (XRD vs Embedding): 0.3
+
+Top candidates
+Rank CIF Score Formula SpaceGroup CrystalSystem
+1 1010991.cif 0.730031 CuCl F-43m cubic
+2 1011151.cif 0.711780 FeCu2SnS4 I-42m tetragonal
+3 1000043.cif 0.688207 CaF2 Fm-3m cubic
+4 1011233.cif 0.687839 Zn2.64Fe1.36S4 F-43m cubic
+5 1011301.cif 0.683829 AlP F-43m cubic
+6 1011232.cif 0.683776 Zn2.92Fe1.08S4 F-43m cubic
+7 custom_Si_diamond.cif 0.680518 Si Fd-3m cubic
+8 1008148.cif 0.671128 CoSi2 Fm-3m cubic
+9 1008194.cif 0.663781 Y4CdMo3O16 Pn-3n cubic
+10 1010589.cif 0.654096 Sm2O3 I2_13 cubic

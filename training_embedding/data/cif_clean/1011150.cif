@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Bi2Te2S
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.31000000
+_cell_length_b   10.31000000
+_cell_length_c   10.31000000
+_cell_angle_alpha   24.17000000
+_cell_angle_beta   24.17000000
+_cell_angle_gamma   24.17000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Bi2Te2S
+_chemical_formula_sum   'Bi2 Te2 S1'
+_cell_volume   161.46852774
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Bi0+  0.0
+  Te0+  0.0
+  S0+  0.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Bi0+  Bi1  1  0.39200000  0.39200000  0.39200000  1.0
+  Bi0+  Bi1  1  0.60800000  0.60800000  0.60800000  1.0
+  Te0+  Te1  1  0.78800000  0.78800000  0.78800000  1.0
+  Te0+  Te1  1  0.21200000  0.21200000  0.21200000  1.0
+  S0+  S1  1  0.00000000  0.00000000  0.00000000  1.0

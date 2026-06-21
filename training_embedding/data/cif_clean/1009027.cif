@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Hf0.42Ti0.582Pb1O3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.04600000
+_cell_length_b   4.04600000
+_cell_length_c   4.04600000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Hf0.42Ti0.582Pb1O3
+_chemical_formula_sum   'Hf0.42 Ti0.582 Pb1 O3'
+_cell_volume   66.23348934
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Hf3+  3.0
+  Ti4+  4.0
+  Pb2.41+  2.41
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hf3+  Hf1  1  0.50000000  0.50000000  0.50000000  0.42
+  Ti4+  Ti1  1  0.50000000  0.50000000  0.54000000  0.097
+  Ti4+  Ti1  1  0.50000000  0.54000000  0.50000000  0.097
+  Ti4+  Ti1  1  0.54000000  0.50000000  0.50000000  0.097
+  Ti4+  Ti1  1  0.50000000  0.50000000  0.46000000  0.097
+  Ti4+  Ti1  1  0.50000000  0.46000000  0.50000000  0.097
+  Ti4+  Ti1  1  0.46000000  0.50000000  0.50000000  0.097
+  Pb2.41+  Pb1  1  0.00000000  0.00000000  0.00000000  1.0
+  O2-  O1  1  0.50000000  0.50000000  0.00000000  1.0
+  O2-  O1  1  0.50000000  0.00000000  0.50000000  1.0
+  O2-  O1  1  0.00000000  0.50000000  0.50000000  1.0

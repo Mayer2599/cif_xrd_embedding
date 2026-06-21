@@ -1,0 +1,27 @@
+{
+  "xrd_file": "c:\\Users\\COMPUTER\\Documents\\data_xrd\\1a.Eksperimental\\TiO2_anatase.xy",
+  "wavelength_preset": "CuKa",
+  "custom_wavelength": null,
+  "dataset_paths": {
+    "wavelength": 1.5406,
+    "key": "cuka",
+    "sim_dir": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\data\\xrd_simulated",
+    "fingerprint_file": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\data\\xrd_fingerprint_db.json",
+    "embedding_dir": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\data\\embeddings",
+    "model_path": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\models\\xrd_embedding_model.pth",
+    "embed_db": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\data\\embeddings\\embedding_database.npy",
+    "embed_labels": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\data\\embeddings\\embedding_labels.npy"
+  },
+  "shift_bins": 0,
+  "shift_score": 0.3784150916068588,
+  "detected_peaks": 5,
+  "rerank_pool_size": 1572,
+  "use_fingerprint": true,
+  "use_embedding": true,
+  "alpha": 0.7,
+  "output_dir": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\result\\module2_batch_after_fix\\TiO2_anatase_20260323_071934",
+  "top_k": 10,
+  "candidates_csv": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\result\\module2_batch_after_fix\\TiO2_anatase_20260323_071934\\candidates.csv",
+  "candidates_txt": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\result\\module2_batch_after_fix\\TiO2_anatase_20260323_071934\\candidates.txt",
+  "processed_csv": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\result\\module2_batch_after_fix\\TiO2_anatase_20260323_071934\\processed_xrd.csv"
+}

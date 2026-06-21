@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_Mn0.9999Fe2.0001Pb2O3F12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.32000000
+_cell_length_b   9.32000000
+_cell_length_c   3.96180000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mn0.9999Fe2.0001Pb2O3F12
+_chemical_formula_sum   'Mn0.9999 Fe2.0001 Pb2 O3 F12'
+_cell_volume   298.02658341
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Mn2+  2.0
+  Fe3+  3.0
+  Pb2+  2.0
+  O2-  -2.0
+  F-  -1.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn2+  Fe1  1  0.75990000  0.00000000  0.00000000  0.3333
+  Fe3+  Fe1  1  0.75990000  0.00000000  0.00000000  0.6667
+  Mn2+  Fe1  1  0.00000000  0.75990000  0.00000000  0.3333
+  Fe3+  Fe1  1  0.00000000  0.75990000  0.00000000  0.6667
+  Mn2+  Fe1  1  0.24010000  0.24010000  0.00000000  0.3333
+  Fe3+  Fe1  1  0.24010000  0.24010000  0.00000000  0.6667
+  Pb2+  Pb1  1  0.33333333  0.66666667  0.50000000  1.0
+  Pb2+  Pb1  1  0.66666667  0.33333333  0.50000000  1.0
+  O2-  O1  1  0.40810000  0.00000000  0.50000000  1.0
+  O2-  O1  1  0.00000000  0.40810000  0.50000000  1.0
+  O2-  O1  1  0.59190000  0.59190000  0.50000000  1.0
+  F-  F1  1  0.52930000  0.82030000  0.00000000  1.0
+  F-  F1  1  0.17970000  0.70900000  0.00000000  1.0
+  F-  F1  1  0.29100000  0.47070000  0.00000000  1.0
+  F-  F1  1  0.82030000  0.52930000  0.00000000  1.0
+  F-  F1  1  0.70900000  0.17970000  0.00000000  1.0
+  F-  F1  1  0.47070000  0.29100000  0.00000000  1.0
+  F-  F2  1  0.76090000  0.00000000  0.50000000  1.0
+  F-  F2  1  0.00000000  0.76090000  0.50000000  1.0
+  F-  F2  1  0.23910000  0.23910000  0.50000000  1.0
+  F-  F3  1  0.17700000  0.00000000  0.00000000  1.0
+  F-  F3  1  0.00000000  0.17700000  0.00000000  1.0
+  F-  F3  1  0.82300000  0.82300000  0.00000000  1.0

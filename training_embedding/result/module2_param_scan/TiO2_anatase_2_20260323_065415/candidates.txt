@@ -1,0 +1,113 @@
+XRD file: c:\Users\COMPUTER\Documents\data_xrd\1a.Eksperimental\TiO2_anatase(2).xy
+Wavelength preset: CuKa
+Custom wavelength: -
+Grid: 5.0-90.0 (points=1000)
+Shift correction bins: 0 (score=0.3701)
+Detected peaks: 4
+Use fingerprint: 0
+Use embedding: 0
+Rerank pool size: 3933
+Alpha (XRD vs Embedding): 0.7
+
+Top candidates
+Rank CIF Score Formula SpaceGroup CrystalSystem
+1 1011062.cif 0.905415   
+2 1007079.cif 0.896990 CoPNO5 Pmn2_1 orthorhombic
+3 1007254.cif 0.896990 CoPNO5 Pmn2_1 orthorhombic
+4 1000113.cif 0.876120 VPH5NO6 Pca2_1 orthorhombic
+5 1004023.cif 0.875809 KLaCr2O8 P2_1/c monoclinic
+6 1000080.cif 0.873098 VPNO6 Pbca orthorhombic
+7 1010483.cif 0.864883 AgC8S4N4Cl I-4 tetragonal
+8 1005046.cif 0.862378 Ta4SiTe4 Pbam orthorhombic
+9 1008806.cif 0.858474 Ti2P2H4O11 P-1 triclinic
+10 1000502.cif 0.854163 Na2Gd2B2O7 P2_1/c monoclinic
+11 1008454.cif 0.849844 CaP3H10NO12 P2_12_12 orthorhombic
+12 mp-9920_TiS3.cif 0.848801 TiS3 P2_1/m monoclinic
+13 1000020.cif 0.847208 As2H30Pt(C6Cl)2 P2_1/c monoclinic
+14 1007014.cif 0.841078 BaAgP3O13 C2/c monoclinic
+15 mp-6174_Mg2Al4Si5O18.cif 0.840138 Mg2Al4Si5O18 Cccm orthorhombic
+16 1010442.cif 0.835690 KICl4 P2_1/c monoclinic
+17 1008257.cif 0.831627 SbCN2OF3 Pca2_1 orthorhombic
+18 1008241.cif 0.831379 Cr2HgN2Cl2O7 P2_1/c monoclinic
+19 1000392.cif 0.824443 Ca4Tl2CO9 I4/mmm tetragonal
+20 1010096.cif 0.824195 Br Cmce orthorhombic
+21 1008019.cif 0.823576 NaCdP2NO10 Cc monoclinic
+22 1000271.cif 0.819213 Mo5N4O17 P-1 triclinic
+23 1000139.cif 0.818985 BaGaO2F5 P2_1/m monoclinic
+24 1010482.cif 0.816234 CuC8S4N4Cl I-4 tetragonal
+25 1010998.cif 0.813619 Na8Al6Si6SO28 P-43m cubic
+26 1008120.cif 0.809906 NaSbNO4F3 Pbca orthorhombic
+27 1007175.cif 0.796087 NaP(HO2)2 P-1 triclinic
+28 1009028.cif 0.795934 LiH15N5O3 Pna2_1 orthorhombic
+29 1008186.cif 0.794526 ThI3 Cccm orthorhombic
+30 1000038.cif 0.791155 KMg2AlFeSi3(HO6)2 C2/m monoclinic
+31 1000191.cif 0.790089 Cr2Ag2.0004P4S12 P2/c monoclinic
+32 1000283.cif 0.789812 Mo4H8N2O13 P-1 triclinic
+33 1008103.cif 0.786325 LiY(MoO4)2 P-1 triclinic
+34 1001745.cif 0.782272 NaNb3O8 Pmmn orthorhombic
+35 1001087.cif 0.782078 KTaTiO5 Pnma orthorhombic
+36 1000079.cif 0.782033 KVPO6 Pbca orthorhombic
+37 1000192.cif 0.782012 CrAg(PS3)2 P2/c monoclinic
+38 1007204.cif 0.780034 PH8CN3O4 P2_1/c monoclinic
+39 1008123.cif 0.777238 Sb2C2N4O3F4 C2/c monoclinic
+40 1004000.cif 0.775940 H15W3C3S4N3 P-1 triclinic
+41 1010309.cif 0.775720 FeClO Pmmn orthorhombic
+42 1007007.cif 0.774711 Cd3(P3O14)2 P2_1/c monoclinic
+43 1000458.cif 0.774317 Ga12P12C9N6.004O50F8 P2_1/c monoclinic
+44 1001082.cif 0.773183 K3.4Ti3.4Nb4.6O20 Pnma orthorhombic
+45 1011331.cif 0.772102 K2HgH2Cl4O Pbam orthorhombic
+46 1009039.cif 0.769589 CoPH3O4 Pca2_1 orthorhombic
+47 1004092.cif 0.766459 Na3Bi(PO4)2 Pnma orthorhombic
+48 1001079.cif 0.766127 Sn5W8O23 P6_3/m hexagonal
+49 1008018.cif 0.765566 K4HfC8O21 P2_1/c monoclinic
+50 1007224.cif 0.763422 Li2CuP6H20C2(N3O11)2 P-1 triclinic
+51 1004025.cif 0.761303 ZnP2H11C2NO8 Cc monoclinic
+52 1011074.cif 0.761214 CaSO6 C2/m monoclinic
+53 1008880.cif 0.760187 K5P2Au P6_3/mmc hexagonal
+54 1010230.cif 0.758529 K2TeCl6 C2/m monoclinic
+55 1007172.cif 0.758146 K2P2H2O7 P-1 triclinic
+56 1011153.cif 0.757979 Al2Si4HO12 C2/c monoclinic
+57 1007179.cif 0.756507 Na4Ca2P8O35 Pma2 orthorhombic
+58 1007218.cif 0.756507 Na4Ca2P8O35 Pma2 orthorhombic
+59 1008122.cif 0.751897 K2Sb2S(O2F3)2 P2_1/c monoclinic
+60 1001600.cif 0.750913 V4Cd3(PO4)6 C2/c monoclinic
+61 1007153.cif 0.750785 BaNaP3(HO2)6 P-1 triclinic
+62 1001081.cif 0.748440 KTiNbO5 Pnma orthorhombic
+63 1008094.cif 0.746156 Cs2CuPb(NO2)6 C2/c monoclinic
+64 1000000.cif 0.740789 AlP2H17C5(NO4)2 P2_1/c monoclinic
+65 1008433.cif 0.737526 LiMnP3(H5O7)2 P-1 triclinic
+66 1008873.cif 0.737023 K3Na2SnAs3 Cmce orthorhombic
+67 1008061.cif 0.735077 Mn2Fe(CO)14 C2/m monoclinic
+68 1007193.cif 0.734707 NaP3H10(NO5)2 P2_1/c monoclinic
+69 1001207.cif 0.734413 TiNbHO5 Pnma orthorhombic
+70 1000084.cif 0.733256 VPH5O7 P2_1/c monoclinic
+71 1007252.cif 0.731784 Zn5P6O37 P-1 triclinic
+72 1001206.cif 0.730286 TiNbHO5 Pnma orthorhombic
+73 1000115.cif 0.727514 Zn11.0004P8H14O30 P6_3mc hexagonal
+74 1008108.cif 0.726908 MnP4(NO6)2 P2_1/c monoclinic
+75 1007021.cif 0.725322 Hg4PNO8 P2_1/c monoclinic
+76 1007011.cif 0.724784 BaCr2PO11 P-1 triclinic
+77 1010541.cif 0.724697 Be3Al2(SiO3)6 P6/mcc hexagonal
+78 1001205.cif 0.723829 TiNbHO5 Pnma orthorhombic
+79 1001746.cif 0.723827 Rb0.5P8W8O40 Cmc2_1 orthorhombic
+80 1007135.cif 0.723227 Na3CuP3O22 P2_1/c monoclinic
+81 1004126.cif 0.717556 InS3(NO4)3 R3c trigonal
+82 1008847.cif 0.716848 Re3Se4Br P2_1/c monoclinic
+83 1008256.cif 0.716794 UBr5 P-1 triclinic
+84 1008214.cif 0.714523 ZnP2(H4O5)2 P-1 triclinic
+85 1001208.cif 0.712145 KNb3O8 Cmcm orthorhombic
+86 1010376.cif 0.711234 CdNCl3 Pnma orthorhombic
+87 1000388.cif 0.709897 Ca11.2Tl8.8O24 Pbam orthorhombic
+88 1000459.cif 0.709190 Ca4Al2H22CO20 P1 triclinic
+89 1004121.cif 0.704590 V5CoH20NO22 P-1 triclinic
+90 1000416.cif 0.704478 Ca6.12Tl7.88O18 C2/m monoclinic
+91 1005025.cif 0.702214 Ce3NCl6 Pbca orthorhombic
+92 1005022.cif 0.702214 Ce3NCl6 Pbca orthorhombic
+93 1007034.cif 0.702099 BaP3NO10 P2_1/c monoclinic
+94 1007059.cif 0.701939 CuP3NO9 P2_1/c monoclinic
+95 1007260.cif 0.700905 Ba3Bi2(PO4)4 C2/c monoclinic
+96 1010645.cif 0.698807 FeClO Pmmn orthorhombic
+97 1001169.cif 0.697276 Cd2Ni(ClO2)6 Fdd2 orthorhombic
+98 1007033.cif 0.696923 NaSr(PO4)3 Pnma orthorhombic
+99 1008011.cif 0.696471 PH15(W6O23)2 Pn-3m cubic
+100 1008010.cif 0.695928 PH15(W6O23)2 Pn-3m cubic

@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_RbAlF4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.21240000
+_cell_length_b   7.20730000
+_cell_length_c   6.23960000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbAlF4
+_chemical_formula_sum   'Rb4 Al4 F16'
+_cell_volume   324.34645367
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Rb+  1.0
+  Al3+  3.0
+  F-  -1.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb+  Rb1  1  0.25000000  0.25000000  0.48700000  1.0
+  Rb+  Rb1  1  0.75000000  0.75000000  0.51300000  1.0
+  Rb+  Rb2  1  0.25000000  0.75000000  0.53300000  1.0
+  Rb+  Rb2  1  0.75000000  0.25000000  0.46700000  1.0
+  Al3+  Al1  1  0.00000000  0.00000000  0.00000000  1.0
+  Al3+  Al1  1  0.50000000  0.00000000  0.00000000  1.0
+  Al3+  Al1  1  0.00000000  0.50000000  0.00000000  1.0
+  Al3+  Al1  1  0.50000000  0.50000000  0.00000000  1.0
+  F-  F1  1  0.25000000  0.96440000  0.97900000  1.0
+  F-  F1  1  0.25000000  0.53560000  0.97900000  1.0
+  F-  F1  1  0.75000000  0.03560000  0.02100000  1.0
+  F-  F1  1  0.75000000  0.46440000  0.02100000  1.0
+  F-  F2  1  0.03960000  0.25000000  0.03500000  1.0
+  F-  F2  1  0.46040000  0.25000000  0.03500000  1.0
+  F-  F2  1  0.96040000  0.75000000  0.96500000  1.0
+  F-  F2  1  0.53960000  0.75000000  0.96500000  1.0
+  F-  F3  1  0.99020000  0.97680000  0.27860000  1.0
+  F-  F3  1  0.50980000  0.97680000  0.27860000  1.0
+  F-  F3  1  0.99020000  0.52320000  0.27860000  1.0
+  F-  F3  1  0.50980000  0.52320000  0.27860000  1.0
+  F-  F3  1  0.00980000  0.02320000  0.72140000  1.0
+  F-  F3  1  0.49020000  0.02320000  0.72140000  1.0
+  F-  F3  1  0.00980000  0.47680000  0.72140000  1.0
+  F-  F3  1  0.49020000  0.47680000  0.72140000  1.0

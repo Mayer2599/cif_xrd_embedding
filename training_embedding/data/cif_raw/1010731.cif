@@ -1,0 +1,38 @@
+#------------------------------------------------------------------------------
+#$Date: 2014-07-11 17:35:18 +0300 (Fri, 11 Jul 2014) $
+#$Revision: 120071 $
+#$URL: file:///home/coder/svn-repositories/_RELOADED_COD/cod-reloaded/cif/1/01/07/1010731.cif $
+#------------------------------------------------------------------------------
+#
+# This file is available in the Crystallography Open Database (COD),
+# http://www.crystallography.net/
+#
+# All data on this site have been placed in the public domain by the
+# contributors.
+#
+data_1010731
+_chemical_name_systematic          'Indium fluoride'
+_chemical_formula_structural       'In F3'
+_chemical_formula_sum              'F3 In'
+_publ_section_title                'Fluoride von Gallium, Indium und Thallium'
+loop_
+_publ_author_name
+  'Hannebohn, O'
+  'Klemm, W'
+_journal_name_full
+;
+Zeitschrift fuer Anorganische und Allgemeine Chemie
+;
+_journal_coden_ASTM                ZAACAB
+_journal_volume                    229
+_journal_year                      1936
+_journal_page_first                337
+_journal_page_last                 351
+loop_
+_atom_site_label
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+? ? ? ?
+_cod_database_code 1010731
+_journal_paper_doi 10.1002/zaac.19362290402

@@ -1,0 +1,51 @@
+# generated using pymatgen
+data_Sr0.5La3.5Ni2O4.418
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.77970000
+_cell_length_b   3.85490000
+_cell_length_c   12.65700000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr0.5La3.5Ni2O4.418
+_chemical_formula_sum   'Sr0.5 La3.5 Ni2 O4.418'
+_cell_volume   184.41711651
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  La2+  2.0
+  Ni0.42+  0.42
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr1  1  0.00000000  0.00000000  0.36230000  0.125
+  La2+  Sr1  1  0.00000000  0.00000000  0.36230000  0.875
+  Sr2+  Sr1  1  0.00000000  0.00000000  0.63770000  0.125
+  La2+  Sr1  1  0.00000000  0.00000000  0.63770000  0.875
+  Sr2+  Sr1  1  0.50000000  0.50000000  0.86230000  0.125
+  La2+  Sr1  1  0.50000000  0.50000000  0.86230000  0.875
+  Sr2+  Sr1  1  0.50000000  0.50000000  0.13770000  0.125
+  La2+  Sr1  1  0.50000000  0.50000000  0.13770000  0.875
+  Ni0.42+  Ni1  1  0.00000000  0.00000000  0.00000000  1.0
+  Ni0.42+  Ni1  1  0.50000000  0.50000000  0.50000000  1.0
+  O2-  O3  1  0.00000000  0.00000000  0.17330000  1.0
+  O2-  O3  1  0.00000000  0.00000000  0.82670000  1.0
+  O2-  O3  1  0.50000000  0.50000000  0.67330000  1.0
+  O2-  O3  1  0.50000000  0.50000000  0.32670000  1.0
+  O2-  O2  1  0.00000000  0.50000000  0.00000000  0.123
+  O2-  O2  1  0.50000000  0.00000000  0.50000000  0.123
+  O2-  O1  1  0.50000000  0.00000000  0.00000000  0.086
+  O2-  O1  1  0.00000000  0.50000000  0.50000000  0.086

@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_CuWO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.69640000
+_cell_length_b   5.82870000
+_cell_length_c   4.87360000
+_cell_angle_alpha   91.63000000
+_cell_angle_beta   92.44000000
+_cell_angle_gamma   82.79000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CuWO4
+_chemical_formula_sum   'Cu2 W2 O8'
+_cell_volume   132.19865760
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cu2+  2.0
+  W6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu2+  Cu1  1  0.49620000  0.66210000  0.23620000  1.0
+  Cu2+  Cu1  1  0.50380000  0.33790000  0.76380000  1.0
+  W6+  W1  1  0.01660000  0.17450000  0.26700000  1.0
+  W6+  W1  1  0.98340000  0.82550000  0.73300000  1.0
+  O2-  O1  1  0.24810000  0.35560000  0.41710000  1.0
+  O2-  O1  1  0.75190000  0.64440000  0.58290000  1.0
+  O2-  O2  1  0.22430000  0.87690000  0.43240000  1.0
+  O2-  O2  1  0.77570000  0.12310000  0.56760000  1.0
+  O2-  O3  1  0.72930000  0.38590000  0.09560000  1.0
+  O2-  O3  1  0.27070000  0.61410000  0.90440000  1.0
+  O2-  O4  1  0.78450000  0.90360000  0.05120000  1.0
+  O2-  O4  1  0.21550000  0.09640000  0.94880000  1.0

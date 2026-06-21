@@ -1,0 +1,49 @@
+#------------------------------------------------------------------------------
+#$Date: 2014-07-11 17:35:18 +0300 (Fri, 11 Jul 2014) $
+#$Revision: 120071 $
+#$URL: file:///home/coder/svn-repositories/_RELOADED_COD/cod-reloaded/cif/1/01/07/1010733.cif $
+#------------------------------------------------------------------------------
+#
+# This file is available in the Crystallography Open Database (COD),
+# http://www.crystallography.net/
+#
+# All data on this site have been placed in the public domain by the
+# contributors.
+#
+data_1010733
+_chemical_name_systematic          'Zinc tetrakis(thiocyanato)mercurate'
+_chemical_formula_structural       'Zn Hg (C N S)4'
+_chemical_formula_sum              'Hg N4 S4 Zn'
+_publ_section_title
+;
+Ueber das System Zn Hg (C N S)~4~ - Cu Hg (C N S)~4~
+;
+loop_
+_publ_author_name
+  'Straumanis, M'
+  'Ence, E'
+_journal_name_full
+;
+Zeitschrift fuer Anorganische und Allgemeine Chemie
+;
+_journal_coden_ASTM                ZAACAB
+_journal_volume                    228
+_journal_year                      1936
+_journal_page_first                334
+_journal_page_last                 340
+_cell_length_a                     7.823
+_cell_length_b                     7.823
+_cell_length_c                     4.319
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       264.3
+_cell_formula_units_Z              0
+loop_
+_atom_site_label
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+? ? ? ?
+_cod_database_code 1010733
+_journal_paper_doi 10.1002/zaac.19362280403

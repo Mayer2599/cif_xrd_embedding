@@ -1,0 +1,43 @@
+#------------------------------------------------------------------------------
+#$Date: 2012-02-28 14:14:52 +0200 (Tue, 28 Feb 2012) $
+#$Revision: 35911 $
+#$URL: file:///home/coder/svn-repositories/_RELOADED_COD/cod-reloaded/cif/1/01/08/1010831.cif $
+#------------------------------------------------------------------------------
+#
+# This file is available in the Crystallography Open Database (COD),
+# http://www.crystallography.net/
+#
+# All data on this site have been placed in the public domain by the
+# contributors.
+#
+data_1010831
+_chemical_name_systematic          'Dirubidium silver hexanitrocobaltate'
+_chemical_formula_structural       'Rb2 Ag Co (N O2)6'
+_chemical_formula_sum              'Ag Co N6 O12 Rb2'
+_publ_section_title                'Cobaltinitriti misti.'
+loop_
+_publ_author_name
+  'Ferrari, A'
+  'Coghi, L'
+  'Piovosi, N'
+_journal_name_full                 'Gazzetta Chimica Italiana'
+_journal_coden_ASTM                GCITA9
+_journal_volume                    70
+_journal_year                      1940
+_journal_page_first                812
+_journal_page_last                 822
+_cell_length_a                     10.41
+_cell_length_b                     10.41
+_cell_length_c                     10.41
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       1128.1
+_cell_formula_units_Z              1
+loop_
+_atom_site_label
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+? ? ? ?
+_cod_database_code 1010831

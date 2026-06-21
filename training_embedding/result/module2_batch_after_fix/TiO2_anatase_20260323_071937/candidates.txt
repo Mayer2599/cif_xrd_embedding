@@ -1,0 +1,23 @@
+XRD file: c:\Users\COMPUTER\Documents\data_xrd\1a.Eksperimental\TiO2_anatase.xy
+Wavelength preset: CuKa
+Custom wavelength: -
+Grid: 5.0-90.0 (points=1000)
+Shift correction bins: 0 (score=0.3784)
+Detected peaks: 5
+Use fingerprint: 1
+Use embedding: 1
+Rerank pool size: 1572
+Alpha (XRD vs Embedding): 0.3
+
+Top candidates
+Rank CIF Score Formula SpaceGroup CrystalSystem
+1 1000476.cif 0.623770 FeF3 R-3c trigonal
+2 1000179.cif 0.591784 Na0.22Fe2F6 R-3c trigonal
+3 1011154.cif 0.568443 Sb2S3 Pnma orthorhombic
+4 1008465.cif 0.567118 K2PAu Cmcm orthorhombic
+5 1009009.cif 0.564803 GaAsO4 P3_121 trigonal
+6 1010214.cif 0.557422 NaClO4 Cmcm orthorhombic
+7 1011062.cif 0.555041   
+8 1011303.cif 0.545591 Sr2Ni(NO2)6 Fm-3m cubic
+9 1011335.cif 0.545559 Fe2P P-62m hexagonal
+10 1011072.cif 0.543432 Be2Al2Si2HO10 P2_1/c monoclinic

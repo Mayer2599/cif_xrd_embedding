@@ -1,0 +1,43 @@
+{
+  "batch_dir": "result\\\\module3\\\\sample__structure",
+  "benchmark_dir": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\result\\module2\\batch_benchmark_cuka_20260323_083046",
+  "target_map_file": "",
+  "wavelength_preset": "CuKa",
+  "custom_wavelength": null,
+  "auto_detect_wavelength": false,
+  "top_k_requested": 5,
+  "top_k_evaluated": 10,
+  "hit_k_values": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "total_files": 3,
+  "successful_files": 2,
+  "error_files": 1,
+  "missing_target_files": 0,
+  "evaluated_files": 2,
+  "found_target_files": 0,
+  "target_found_rate": 0.0,
+  "mean_target_rank": null,
+  "median_target_rank": null,
+  "hit_at_k": {
+    "1": {
+      "count": 0,
+      "rate": 0.0
+    },
+    "3": {
+      "count": 0,
+      "rate": 0.0
+    },
+    "5": {
+      "count": 0,
+      "rate": 0.0
+    },
+    "10": {
+      "count": 0,
+      "rate": 0.0
+    }
+  }
+}

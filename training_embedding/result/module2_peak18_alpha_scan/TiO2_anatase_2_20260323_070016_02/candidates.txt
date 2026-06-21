@@ -1,0 +1,23 @@
+XRD file: c:\Users\COMPUTER\Documents\data_xrd\1a.Eksperimental\TiO2_anatase(2).xy
+Wavelength preset: CuKa
+Custom wavelength: -
+Grid: 5.0-90.0 (points=1000)
+Shift correction bins: 0 (score=0.3701)
+Detected peaks: 2
+Use fingerprint: 1
+Use embedding: 1
+Rerank pool size: 1495
+Alpha (XRD vs Embedding): 0.5
+
+Top candidates
+Rank CIF Score Formula SpaceGroup CrystalSystem
+1 1009028.cif 0.735630 LiH15N5O3 Pna2_1 orthorhombic
+2 mp-30999_CuCl2.cif 0.690679 CuCl2 C2/m monoclinic
+3 1007199.cif 0.527998 Ba3(P3O13)2 C2/c monoclinic
+4 1000502.cif 0.511149 Na2Gd2B2O7 P2_1/c monoclinic
+5 1004023.cif 0.491045 KLaCr2O8 P2_1/c monoclinic
+6 1001026.cif 0.486179   
+7 1010942.cif 0.484678 TiO2 I4_1/amd tetragonal
+8 1008317.cif 0.479461 SmSI R-3m trigonal
+9 1000000.cif 0.476012 AlP2H17C5(NO4)2 P2_1/c monoclinic
+10 1001340.cif 0.473403 Np2Co(O4F5)2 P2_1/c monoclinic

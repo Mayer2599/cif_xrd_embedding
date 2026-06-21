@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Er2Si3.334
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.53800000
+_cell_length_b   3.79300000
+_cell_length_c   4.08200000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er2Si3.334
+_chemical_formula_sum   'Er2 Si3.334'
+_cell_volume   101.22802399
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Er0+  0.0
+  Si0+  0.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Er0+  Er1  1  0.00000000  0.00000000  0.50000000  1.0
+  Er0+  Er2  1  0.50000000  0.50000000  0.50000000  1.0
+  Si0+  Si1  1  0.89700000  0.50000000  0.00000000  1.0
+  Si0+  Si1  1  0.10300000  0.50000000  0.00000000  1.0
+  Si0+  Si2  1  0.32800000  0.00000000  0.00000000  0.667
+  Si0+  Si2  1  0.67200000  0.00000000  0.00000000  0.667

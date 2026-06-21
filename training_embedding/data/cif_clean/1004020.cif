@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_CaSnO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.00000000
+_cell_length_b   6.00000000
+_cell_length_c   6.00000000
+_cell_angle_alpha   54.42000000
+_cell_angle_beta   54.42000000
+_cell_angle_gamma   54.42000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaSnO3
+_chemical_formula_sum   'Ca2 Sn2 O6'
+_cell_volume   132.85977118
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ca2+  2.0
+  Sn4+  4.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca2+  Ca1  1  0.36700000  0.36700000  0.36700000  1.0
+  Ca2+  Ca1  1  0.63300000  0.63300000  0.63300000  1.0
+  Sn4+  Sn1  1  0.15530000  0.15530000  0.15530000  1.0
+  Sn4+  Sn1  1  0.84470000  0.84470000  0.84470000  1.0
+  O2-  O1  1  0.55300000  0.96000000  0.20000000  1.0
+  O2-  O1  1  0.96000000  0.20000000  0.55300000  1.0
+  O2-  O1  1  0.20000000  0.55300000  0.96000000  1.0
+  O2-  O1  1  0.44700000  0.04000000  0.80000000  1.0
+  O2-  O1  1  0.04000000  0.80000000  0.44700000  1.0
+  O2-  O1  1  0.80000000  0.44700000  0.04000000  1.0

@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_VFeMoO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.57030000
+_cell_length_b   6.67410000
+_cell_length_c   7.90320000
+_cell_angle_alpha   96.17400000
+_cell_angle_beta   90.26000000
+_cell_angle_gamma   101.27300000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   VFeMoO7
+_chemical_formula_sum   'V2 Fe2 Mo2 O14'
+_cell_volume   286.37684133
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  V5+  5.0
+  Fe3+  3.0
+  Mo6+  6.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  V5+  Mo1  1  0.68650000  0.75880000  0.33410000  0.94
+  Mo6+  Mo1  1  0.68650000  0.75880000  0.33410000  0.06
+  V5+  Mo1  1  0.31350000  0.24120000  0.66590000  0.94
+  Mo6+  Mo1  1  0.31350000  0.24120000  0.66590000  0.06
+  Fe3+  Fe1  1  0.17020000  0.69030000  0.59780000  1.0
+  Fe3+  Fe1  1  0.82980000  0.30970000  0.40220000  1.0
+  V5+  V2  1  0.29990000  0.21030000  0.10820000  0.06
+  Mo6+  V2  1  0.29990000  0.21030000  0.10820000  0.94
+  V5+  V2  1  0.70010000  0.78970000  0.89180000  0.06
+  Mo6+  V2  1  0.70010000  0.78970000  0.89180000  0.94
+  O2-  O1  1  0.89600000  0.63800000  0.42400000  1.0
+  O2-  O1  1  0.10400000  0.36200000  0.57600000  1.0
+  O2-  O2  1  0.21200000  0.00500000  0.60800000  1.0
+  O2-  O2  1  0.78800000  0.99500000  0.39200000  1.0
+  O2-  O3  1  0.76900000  0.04000000  0.90570000  1.0
+  O2-  O3  1  0.23100000  0.96000000  0.09430000  1.0
+  O2-  O4  1  0.67000000  0.71900000  0.09700000  1.0
+  O2-  O4  1  0.33000000  0.28100000  0.90300000  1.0
+  O2-  O5  1  0.41400000  0.69300000  0.41000000  1.0
+  O2-  O5  1  0.58600000  0.30700000  0.59000000  1.0
+  O2-  O6  1  0.43700000  0.70300000  0.76400000  1.0
+  O2-  O6  1  0.56300000  0.29700000  0.23600000  1.0
+  O2-  O7  1  0.92800000  0.69200000  0.79600000  1.0
+  O2-  O7  1  0.07200000  0.30800000  0.20400000  1.0

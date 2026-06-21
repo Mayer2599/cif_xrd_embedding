@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Ba2Ca0.68Er3.32Ni2O9.16
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.68760000
+_cell_length_b   5.74670000
+_cell_length_c   11.30120000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2Ca0.68Er3.32Ni2O9.16
+_chemical_formula_sum   'Ba2 Ca0.68 Er3.32 Ni2 O9.16'
+_cell_volume   239.48972923
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Ca2+  2.0
+  Er3+  3.0
+  Ni1.50+  1.5
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba1  1  0.50000000  0.50000000  0.00000000  1.0
+  Ba2+  Ba1  1  0.00000000  0.00000000  0.50000000  1.0
+  Ca2+  Er1  1  0.50000000  0.00000000  0.20490000  0.17
+  Er3+  Er1  1  0.50000000  0.00000000  0.20490000  0.83
+  Ca2+  Er1  1  0.50000000  0.00000000  0.79510000  0.17
+  Er3+  Er1  1  0.50000000  0.00000000  0.79510000  0.83
+  Ca2+  Er1  1  0.00000000  0.50000000  0.70490000  0.17
+  Er3+  Er1  1  0.00000000  0.50000000  0.70490000  0.83
+  Ca2+  Er1  1  0.00000000  0.50000000  0.29510000  0.17
+  Er3+  Er1  1  0.00000000  0.50000000  0.29510000  0.83
+  Ni1.50+  Ni1  1  0.00000000  0.00000000  0.00000000  1.0
+  Ni1.50+  Ni1  1  0.50000000  0.50000000  0.50000000  1.0
+  O2-  O2  1  0.50000000  0.00000000  0.00000000  0.62
+  O2-  O2  1  0.00000000  0.50000000  0.50000000  0.62
+  O2-  O1  1  0.00000000  0.24050000  0.14760000  0.99
+  O2-  O1  1  0.00000000  0.75950000  0.85240000  0.99
+  O2-  O1  1  0.00000000  0.24050000  0.85240000  0.99
+  O2-  O1  1  0.00000000  0.75950000  0.14760000  0.99
+  O2-  O1  1  0.50000000  0.74050000  0.64760000  0.99
+  O2-  O1  1  0.50000000  0.25950000  0.35240000  0.99
+  O2-  O1  1  0.50000000  0.74050000  0.35240000  0.99
+  O2-  O1  1  0.50000000  0.25950000  0.64760000  0.99

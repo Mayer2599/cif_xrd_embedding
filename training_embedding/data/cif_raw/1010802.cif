@@ -1,0 +1,43 @@
+#------------------------------------------------------------------------------
+#$Date: 2013-03-28 18:17:04 +0200 (Thu, 28 Mar 2013) $
+#$Revision: 77586 $
+#$URL: file:///home/coder/svn-repositories/_RELOADED_COD/cod-reloaded/cif/1/01/08/1010802.cif $
+#------------------------------------------------------------------------------
+#
+# This file is available in the Crystallography Open Database (COD),
+# http://www.crystallography.net/
+#
+# All data on this site have been placed in the public domain by the
+# contributors.
+#
+data_1010802
+loop_
+_publ_author_name
+'Garrido, J'
+'Feo, R'
+_publ_section_title              'Sur les sulfotellurures de bismuth'
+_journal_coden_ASTM              BSFMAU
+_journal_name_full
+;
+Bulletin de la Societe Francaise de Mineralogie (-71,1948)
+;
+_journal_page_first              196
+_journal_page_last               204
+_journal_volume                  61
+_journal_year                    1938
+_chemical_compound_source
+;
+from Ronghten Gill, Cumberland, Collection of the Museum national
+d*Histoire naturelle de Paris
+;
+_chemical_formula_structural     'Bi4 Te S3'
+_chemical_formula_sum            'Bi4 S3 Te'
+_chemical_name_mineral           Gruenlingite
+_chemical_name_systematic        'Bismuth telluride sulfide (4/1/3)'
+_cod_database_code               1010802
+loop_
+_atom_site_label
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+? ? ? ?

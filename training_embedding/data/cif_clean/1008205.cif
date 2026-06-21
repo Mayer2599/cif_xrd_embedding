@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_SbTeI
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.57000000
+_cell_length_b   7.15900000
+_cell_length_c   4.22800000
+_cell_angle_alpha   107.22000000
+_cell_angle_beta   106.18000000
+_cell_angle_gamma   77.19000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SbTeI
+_chemical_formula_sum   'Sb2 Te2 I2'
+_cell_volume   207.75619550
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sb3+  3.0
+  Te2-  -2.0
+  I-  -1.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sb3+  Sb1  1  0.75337000  0.51507000  0.13420000  1.0
+  Sb3+  Sb1  1  0.24663000  0.48493000  0.86580000  1.0
+  Te2-  Te1  1  0.09445000  0.25352000  0.17400000  1.0
+  Te2-  Te1  1  0.90555000  0.74648000  0.82600000  1.0
+  I-  I1  1  0.63647000  0.20036000  0.41840000  1.0
+  I-  I1  1  0.36353000  0.79964000  0.58160000  1.0

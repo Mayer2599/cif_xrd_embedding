@@ -1,0 +1,56 @@
+# generated using pymatgen
+data_Cd2P3I
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.24300000
+_cell_length_b   9.33400000
+_cell_length_c   7.51600000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   99.80000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cd2P3I
+_chemical_formula_sum   'Cd8 P12 I4'
+_cell_volume   569.84390418
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cd2+  2.0
+  P-  -1.0
+  I-  -1.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd2+  Cd1  1  0.00000000  0.14100000  0.00000000  1.0
+  Cd2+  Cd1  1  0.00000000  0.85900000  0.50000000  1.0
+  Cd2+  Cd1  1  0.50000000  0.64100000  0.00000000  1.0
+  Cd2+  Cd1  1  0.50000000  0.35900000  0.50000000  1.0
+  Cd2+  Cd2  1  0.50000000  0.14500000  0.06900000  1.0
+  Cd2+  Cd2  1  0.50000000  0.85500000  0.56900000  1.0
+  Cd2+  Cd2  1  0.00000000  0.64500000  0.06900000  1.0
+  Cd2+  Cd2  1  0.00000000  0.35500000  0.56900000  1.0
+  P-  P1  1  0.14700000  0.04300000  0.32400000  1.0
+  P-  P1  1  0.14700000  0.95700000  0.82400000  1.0
+  P-  P1  1  0.64700000  0.54300000  0.32400000  1.0
+  P-  P1  1  0.64700000  0.45700000  0.82400000  1.0
+  P-  P2  1  0.74200000  0.29000000  0.04000000  1.0
+  P-  P2  1  0.74200000  0.71000000  0.54000000  1.0
+  P-  P2  1  0.24200000  0.79000000  0.04000000  1.0
+  P-  P2  1  0.24200000  0.21000000  0.54000000  1.0
+  P-  P3  1  0.38800000  0.04400000  0.76100000  1.0
+  P-  P3  1  0.38800000  0.95600000  0.26100000  1.0
+  P-  P3  1  0.88800000  0.54400000  0.76100000  1.0
+  P-  P3  1  0.88800000  0.45600000  0.26100000  1.0
+  I-  I1  1  0.24000000  0.37400000  0.06000000  1.0
+  I-  I1  1  0.24000000  0.62600000  0.56000000  1.0
+  I-  I1  1  0.74000000  0.87400000  0.06000000  1.0
+  I-  I1  1  0.74000000  0.12600000  0.56000000  1.0

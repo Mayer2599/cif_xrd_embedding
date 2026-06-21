@@ -1,0 +1,39 @@
+{
+  "xrd_file": "C:/Users/COMPUTER/Documents/data_xrd/1a.Eksperimental/TiO2_anatase(2).xy",
+  "wavelength_preset": "CuKa",
+  "custom_wavelength": null,
+  "dataset_paths": {
+    "wavelength": 1.5406,
+    "key": "cuka",
+    "sim_dir": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\data\\xrd_simulated",
+    "fingerprint_file": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\data\\xrd_fingerprint_db.json",
+    "embedding_dir": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\data\\embeddings",
+    "model_path": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\models\\xrd_embedding_model.pth",
+    "embed_db": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\data\\embeddings\\embedding_database.npy",
+    "embed_labels": "C:\\Users\\COMPUTER\\Documents\\AI_XRD_APP\\data\\embeddings\\embedding_labels.npy"
+  },
+  "shift_bins": 0,
+  "shift_score": 0.37005725467092665,
+  "detected_peaks": 4,
+  "peak_tol_effective": 0.12,
+  "peak_min_match_effective": 4,
+  "peak_weight_effective": 1.0,
+  "material_hint_enabled": true,
+  "material_hint_formulas": [
+    "tio2"
+  ],
+  "material_hint_aliases": {
+    "anatase": "tio2"
+  },
+  "rerank_pool_size": 3934,
+  "use_fingerprint": true,
+  "use_embedding": true,
+  "alpha": 0.5,
+  "alpha_effective": 0.3,
+  "output_dir": "C:/Users/COMPUTER/Documents/AI_XRD_APP/result/module2_hint_fix_check2\\TiO2_anatase_2_20260401_103310",
+  "top_k": 50,
+  "copy_candidates": false,
+  "candidates_csv": "C:/Users/COMPUTER/Documents/AI_XRD_APP/result/module2_hint_fix_check2\\TiO2_anatase_2_20260401_103310\\candidates.csv",
+  "candidates_txt": "C:/Users/COMPUTER/Documents/AI_XRD_APP/result/module2_hint_fix_check2\\TiO2_anatase_2_20260401_103310\\candidates.txt",
+  "processed_csv": "C:/Users/COMPUTER/Documents/AI_XRD_APP/result/module2_hint_fix_check2\\TiO2_anatase_2_20260401_103310\\processed_xrd.csv"
+}

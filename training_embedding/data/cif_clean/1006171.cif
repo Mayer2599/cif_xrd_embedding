@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_SrSm3Mn4O12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.49800000
+_cell_length_b   7.67200000
+_cell_length_c   5.43500000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.47000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrSm3Mn4O12
+_chemical_formula_sum   'Sr1 Sm3 Mn4 O12'
+_cell_volume   229.24415223
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  Sm3+  3.0
+  Mn3.25+  3.25
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr1  1  0.04300000  0.23700000  0.97800000  0.25
+  Sm3+  Sr1  1  0.04300000  0.23700000  0.97800000  0.75
+  Sr2+  Sr1  1  0.45700000  0.76300000  0.47800000  0.25
+  Sm3+  Sr1  1  0.45700000  0.76300000  0.47800000  0.75
+  Sr2+  Sr1  1  0.95700000  0.76300000  0.02200000  0.25
+  Sm3+  Sr1  1  0.95700000  0.76300000  0.02200000  0.75
+  Sr2+  Sr1  1  0.54300000  0.23700000  0.52200000  0.25
+  Sm3+  Sr1  1  0.54300000  0.23700000  0.52200000  0.75
+  Mn3.25+  Mn1  1  0.50000000  0.00000000  0.00000000  1.0
+  Mn3.25+  Mn1  1  0.00000000  0.00000000  0.50000000  1.0
+  Mn3.25+  Mn2  1  0.00000000  0.50000000  0.50000000  1.0
+  Mn3.25+  Mn2  1  0.50000000  0.50000000  0.00000000  1.0
+  O2-  O1  1  0.49200000  0.24700000  0.04900000  1.0
+  O2-  O1  1  0.00800000  0.75300000  0.54900000  1.0
+  O2-  O1  1  0.50800000  0.75300000  0.95100000  1.0
+  O2-  O1  1  0.99200000  0.24700000  0.45100000  1.0
+  O2-  O2  1  0.30200000  0.03500000  0.70300000  1.0
+  O2-  O2  1  0.19800000  0.96500000  0.20300000  1.0
+  O2-  O2  1  0.69800000  0.96500000  0.29700000  1.0
+  O2-  O2  1  0.80200000  0.03500000  0.79700000  1.0
+  O2-  O3  1  0.71800000  0.54500000  0.30600000  1.0
+  O2-  O3  1  0.78200000  0.45500000  0.80600000  1.0
+  O2-  O3  1  0.28200000  0.45500000  0.69400000  1.0
+  O2-  O3  1  0.21800000  0.54500000  0.19400000  1.0

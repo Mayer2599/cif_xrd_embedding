@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_SmSI
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.54700000
+_cell_length_b   4.54700000
+_cell_length_c   32.63000000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmSI
+_chemical_formula_sum   'Sm6 S6 I6'
+_cell_volume   584.24851054
+_cell_formula_units_Z   6
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sm3+  3.0
+  S2-  -2.0
+  I-  -1.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm3+  Sm1  1  0.00000000  0.00000000  0.38150000  1.0
+  Sm3+  Sm1  1  0.00000000  0.00000000  0.61850000  1.0
+  Sm3+  Sm1  1  0.33333333  0.66666667  0.04816667  1.0
+  Sm3+  Sm1  1  0.66666667  0.33333333  0.71483333  1.0
+  Sm3+  Sm1  1  0.33333333  0.66666667  0.28516667  1.0
+  Sm3+  Sm1  1  0.66666667  0.33333333  0.95183333  1.0
+  S2-  S1  1  0.00000000  0.00000000  0.30170000  1.0
+  S2-  S1  1  0.00000000  0.00000000  0.69830000  1.0
+  S2-  S1  1  0.33333333  0.66666667  0.96836667  1.0
+  S2-  S1  1  0.66666667  0.33333333  0.63503333  1.0
+  S2-  S1  1  0.33333333  0.66666667  0.36496667  1.0
+  S2-  S1  1  0.66666667  0.33333333  0.03163333  1.0
+  I-  I1  1  0.00000000  0.00000000  0.11590000  1.0
+  I-  I1  1  0.00000000  0.00000000  0.88410000  1.0
+  I-  I1  1  0.33333333  0.66666667  0.78256667  1.0
+  I-  I1  1  0.66666667  0.33333333  0.44923333  1.0
+  I-  I1  1  0.33333333  0.66666667  0.55076667  1.0
+  I-  I1  1  0.66666667  0.33333333  0.21743333  1.0

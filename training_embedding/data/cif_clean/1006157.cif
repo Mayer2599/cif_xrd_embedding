@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_Tb0.624Co3Ge2.884
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.09710000
+_cell_length_b   5.09710000
+_cell_length_c   3.93090000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb0.624Co3Ge2.884
+_chemical_formula_sum   'Tb0.624 Co3 Ge2.884'
+_cell_volume   88.44411399
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Tb0+  0.0
+  Co0+  0.0
+  Ge0+  0.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tb0+  Ge1  1  0.00000000  0.00000000  0.00000000  0.36
+  Ge0+  Ge1  1  0.00000000  0.00000000  0.00000000  0.14
+  Tb0+  Ge2  1  0.00000000  0.00000000  0.31650000  0.132
+  Ge0+  Ge2  1  0.00000000  0.00000000  0.31650000  0.372
+  Tb0+  Ge2  1  0.00000000  0.00000000  0.68350000  0.132
+  Ge0+  Ge2  1  0.00000000  0.00000000  0.68350000  0.372
+  Co0+  Co1  1  0.50000000  0.00000000  0.50000000  1.0
+  Co0+  Co1  1  0.00000000  0.50000000  0.50000000  1.0
+  Co0+  Co1  1  0.50000000  0.50000000  0.50000000  1.0
+  Ge0+  Ge3  1  0.33333333  0.66666667  0.00000000  1.0
+  Ge0+  Ge3  1  0.66666667  0.33333333  0.00000000  1.0

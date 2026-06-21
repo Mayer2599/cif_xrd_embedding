@@ -1,0 +1,63 @@
+XRD file: c:\Users\COMPUTER\Documents\data_xrd\1a.Eksperimental\TiO2_anatase(2).xy
+Wavelength preset: CuKa
+Custom wavelength: -
+Grid: 5.0-90.0 (points=1000)
+Shift correction bins: 0 (score=0.3701)
+Detected peaks: 2
+Use fingerprint: 1
+Use embedding: 1
+Rerank pool size: 3933
+Alpha (XRD vs Embedding): 0.3
+
+Top candidates
+Rank CIF Score Formula SpaceGroup CrystalSystem
+1 1009028.cif 0.747703 LiH15N5O3 Pna2_1 orthorhombic
+2 mp-30999_CuCl2.cif 0.734352 CuCl2 C2/m monoclinic
+3 1007220.cif 0.688294 K3Ag2(PO4)5 P-1 triclinic
+4 mp-390_TiO2.cif 0.630084 TiO2 I4_1/amd tetragonal
+5 1010836.cif 0.575619 CaI2 P-3m1 trigonal
+6 1011008.cif 0.566383 Al(ClO2)3 R-3c trigonal
+7 1007199.cif 0.548395 Ba3(P3O13)2 C2/c monoclinic
+8 1010430.cif 0.545570 AlAsO4 P3_121 trigonal
+9 1010942.cif 0.535196 TiO2 I4_1/amd tetragonal
+10 1000502.cif 0.519776 Na2Gd2B2O7 P2_1/c monoclinic
+11 1009010.cif 0.518173 GaAsO4 P3_121 trigonal
+12 1009009.cif 0.517997 GaAsO4 P3_121 trigonal
+13 1009008.cif 0.517642 GaAsO4 P3_121 trigonal
+14 1009007.cif 0.517529 GaAsO4 P3_121 trigonal
+15 1009006.cif 0.517327 GaAsO4 P3_121 trigonal
+16 1009005.cif 0.517067 GaAsO4 P3_121 trigonal
+17 1009004.cif 0.516715 GaAsO4 P3_121 trigonal
+18 1001026.cif 0.510345   
+19 1008317.cif 0.509336 SmSI R-3m trigonal
+20 1001650.cif 0.507799 Sr4Pr4Tl1.4Cu4Hg0.6O18 I4/mmm tetragonal
+21 1000269.cif 0.506992 CsBaCr3F12 C2/c monoclinic
+22 1001581.cif 0.506481 Sr4Ce0.8Gd3.2Tl1Cu4Pb1O18 I4/mmm tetragonal
+23 1001580.cif 0.506460 Sr4Gd4TlCu4PbO18 I4/mmm tetragonal
+24 1008697.cif 0.505044 Zr4.76Ti7.24O24 Pbcn orthorhombic
+25 mp-1001836_MnGa.cif 0.500151 MnGa P4/mmm tetragonal
+26 1004023.cif 0.498367 KLaCr2O8 P2_1/c monoclinic
+27 1001340.cif 0.497094 Np2Co(O4F5)2 P2_1/c monoclinic
+28 1000146.cif 0.496532 Rb2NaAl3F12 P2_1/m monoclinic
+29 1007225.cif 0.495034 TeP4H26(NO5)4 P2_1/c monoclinic
+30 1007044.cif 0.494683 Na3V5O23 P-1 triclinic
+31 1000000.cif 0.491369 AlP2H17C5(NO4)2 P2_1/c monoclinic
+32 1009003.cif 0.491317 GaAsO4 P3_121 trigonal
+33 1009000.cif 0.490995 GaAsO4 P3_121 trigonal
+34 1009001.cif 0.490935 GaAsO4 P3_121 trigonal
+35 1009002.cif 0.490858 GaAsO4 P3_121 trigonal
+36 1007048.cif 0.486727 K3Cr4PO16 Cc monoclinic
+37 1008156.cif 0.486547 XeF2 I4/mmm tetragonal
+38 1011151.cif 0.484668 FeCu2SnS4 I-42m tetragonal
+39 1001175.cif 0.483421 Ba3Fe2WO9 P6_3/mmc hexagonal
+40 1011227.cif 0.482097 CaSiO3 P2_1/c monoclinic
+41 1001121.cif 0.481836 Rb2Sn(GeO3)3 P-3c1 trigonal
+42 1001654.cif 0.480671 Sr7Cu2HgBiSbO15 Pmma orthorhombic
+43 1009039.cif 0.478752 CoPH3O4 Pca2_1 orthorhombic
+44 1001001.cif 0.478023 Rb2Ge4O9 P-3c1 trigonal
+45 1010922.cif 0.476713 SbO2 Pnna orthorhombic
+46 1011088.cif 0.476119 FeHO2 Cmcm orthorhombic
+47 1010299.cif 0.475802 BPO4 I-4 tetragonal
+48 1004126.cif 0.474268 InS3(NO4)3 R3c trigonal
+49 1010448.cif 0.473040 NaCN Immm orthorhombic
+50 1004107.cif 0.472278 U2V2O11 P2_1/c monoclinic

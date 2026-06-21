@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_Sb2TeSe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.11200000
+_cell_length_b   4.11200000
+_cell_length_c   29.49500000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sb2TeSe2
+_chemical_formula_sum   'Sb6 Te3 Se6'
+_cell_volume   431.90202888
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sb3+  3.0
+  Te2-  -2.0
+  Se2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sb3+  Sb1  1  0.00000000  0.00000000  0.39000000  1.0
+  Sb3+  Sb1  1  0.33333333  0.66666667  0.05666667  1.0
+  Sb3+  Sb1  1  0.66666667  0.33333333  0.72333333  1.0
+  Sb3+  Sb2  1  0.00000000  0.00000000  0.59880000  1.0
+  Sb3+  Sb2  1  0.33333333  0.66666667  0.26546667  1.0
+  Sb3+  Sb2  1  0.66666667  0.33333333  0.93213333  1.0
+  Te2-  Te1  1  0.00000000  0.00000000  0.20800000  1.0
+  Te2-  Te1  1  0.33333333  0.66666667  0.87466667  1.0
+  Te2-  Te1  1  0.66666667  0.33333333  0.54133333  1.0
+  Se2-  Se1  1  0.00000000  0.00000000  0.77900000  1.0
+  Se2-  Se1  1  0.33333333  0.66666667  0.44566667  1.0
+  Se2-  Se1  1  0.66666667  0.33333333  0.11233333  1.0
+  Se2-  Se2  1  0.00000000  0.00000000  0.99510000  1.0
+  Se2-  Se2  1  0.33333333  0.66666667  0.66176667  1.0
+  Se2-  Se2  1  0.66666667  0.33333333  0.32843333  1.0

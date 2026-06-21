@@ -1,0 +1,51 @@
+# generated using pymatgen
+data_Ba0.39Sr2.61Sn6As6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.22700000
+_cell_length_b   4.22700000
+_cell_length_c   26.87800000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   120.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba0.39Sr2.61Sn6As6
+_chemical_formula_sum   'Ba0.39 Sr2.61 Sn6 As6'
+_cell_volume   415.90302291
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Sr2+  2.0
+  Sn2+  2.0
+  As3-  -3.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba1  1  0.00000000  0.00000000  0.79020000  0.13
+  Sr2+  Ba1  1  0.00000000  0.00000000  0.79020000  0.87
+  Ba2+  Ba1  1  0.33333333  0.66666667  0.45686667  0.13
+  Sr2+  Ba1  1  0.33333333  0.66666667  0.45686667  0.87
+  Ba2+  Ba1  1  0.66666667  0.33333333  0.12353333  0.13
+  Sr2+  Ba1  1  0.66666667  0.33333333  0.12353333  0.87
+  Sn2+  Sn1  1  0.00000000  0.00000000  0.00000000  1.0
+  Sn2+  Sn1  1  0.33333333  0.66666667  0.66666667  1.0
+  Sn2+  Sn1  1  0.66666667  0.33333333  0.33333333  1.0
+  Sn2+  Sn2  1  0.00000000  0.00000000  0.58380000  1.0
+  Sn2+  Sn2  1  0.33333333  0.66666667  0.25046667  1.0
+  Sn2+  Sn2  1  0.66666667  0.33333333  0.91713333  1.0
+  As3-  As1  1  0.00000000  0.00000000  0.38500000  1.0
+  As3-  As1  1  0.33333333  0.66666667  0.05166667  1.0
+  As3-  As1  1  0.66666667  0.33333333  0.71833333  1.0
+  As3-  As2  1  0.00000000  0.00000000  0.20130000  1.0
+  As3-  As2  1  0.33333333  0.66666667  0.86796667  1.0
+  As3-  As2  1  0.66666667  0.33333333  0.53463333  1.0

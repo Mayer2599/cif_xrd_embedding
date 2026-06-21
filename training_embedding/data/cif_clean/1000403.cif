@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Ba2V2CuF12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.36500000
+_cell_length_b   6.95000000
+_cell_length_c   7.43300000
+_cell_angle_alpha   65.05000000
+_cell_angle_beta   70.26000000
+_cell_angle_gamma   73.19000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2V2CuF12
+_chemical_formula_sum   'Ba2 V2 Cu1 F12'
+_cell_volume   232.99853558
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  V3+  3.0
+  Cu2+  2.0
+  F-  -1.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba1  1  0.70750000  0.79680000  0.76410000  1.0
+  Ba2+  Ba1  1  0.29250000  0.20320000  0.23590000  1.0
+  V3+  V1  1  0.50000000  0.50000000  0.50000000  1.0
+  V3+  V2  1  0.05220000  0.77530000  0.16790000  0.5
+  Cu2+  V2  1  0.05220000  0.77530000  0.16790000  0.5
+  V3+  V2  1  0.94780000  0.22470000  0.83210000  0.5
+  Cu2+  V2  1  0.94780000  0.22470000  0.83210000  0.5
+  F-  F1  1  0.17300000  0.65420000  0.96260000  1.0
+  F-  F1  1  0.82700000  0.34580000  0.03740000  1.0
+  F-  F2  1  0.46490000  0.78130000  0.49460000  1.0
+  F-  F2  1  0.53510000  0.21870000  0.50540000  1.0
+  F-  F3  1  0.12360000  0.48700000  0.65130000  1.0
+  F-  F3  1  0.87640000  0.51300000  0.34870000  1.0
+  F-  F4  1  0.02240000  0.09500000  0.64190000  1.0
+  F-  F4  1  0.97760000  0.90500000  0.35810000  1.0
+  F-  F5  1  0.25170000  0.03630000  0.95420000  1.0
+  F-  F5  1  0.74830000  0.96370000  0.04580000  1.0
+  F-  F6  1  0.60390000  0.38940000  0.76160000  1.0
+  F-  F6  1  0.39610000  0.61060000  0.23840000  1.0

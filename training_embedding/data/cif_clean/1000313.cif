@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_PrNiO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.41150000
+_cell_length_b   5.37630000
+_cell_length_c   7.61630000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PrNiO3
+_chemical_formula_sum   'Pr4 Ni4 O12'
+_cell_volume   221.58747033
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Pr3+  3.0
+  Ni3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr3+  Pr1  1  0.99450000  0.03050000  0.25000000  1.0
+  Pr3+  Pr1  1  0.50550000  0.53050000  0.25000000  1.0
+  Pr3+  Pr1  1  0.00550000  0.96950000  0.75000000  1.0
+  Pr3+  Pr1  1  0.49450000  0.46950000  0.75000000  1.0
+  Ni3+  Ni1  1  0.50000000  0.00000000  0.00000000  1.0
+  Ni3+  Ni1  1  0.00000000  0.50000000  0.50000000  1.0
+  Ni3+  Ni1  1  0.50000000  0.00000000  0.50000000  1.0
+  Ni3+  Ni1  1  0.00000000  0.50000000  0.00000000  1.0
+  O2-  O1  1  0.06810000  0.49350000  0.25000000  1.0
+  O2-  O1  1  0.43190000  0.99350000  0.25000000  1.0
+  O2-  O1  1  0.93190000  0.50650000  0.75000000  1.0
+  O2-  O1  1  0.56810000  0.00650000  0.75000000  1.0
+  O2-  O2  1  0.71900000  0.28140000  0.03560000  1.0
+  O2-  O2  1  0.78100000  0.78140000  0.46440000  1.0
+  O2-  O2  1  0.28100000  0.71860000  0.53560000  1.0
+  O2-  O2  1  0.21900000  0.21860000  0.96440000  1.0
+  O2-  O2  1  0.28100000  0.71860000  0.96440000  1.0
+  O2-  O2  1  0.21900000  0.21860000  0.53560000  1.0
+  O2-  O2  1  0.71900000  0.28140000  0.46440000  1.0
+  O2-  O2  1  0.78100000  0.78140000  0.03560000  1.0

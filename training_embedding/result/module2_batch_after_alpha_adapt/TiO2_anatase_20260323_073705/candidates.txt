@@ -1,0 +1,34 @@
+XRD file: c:\Users\COMPUTER\Documents\data_xrd\1a.Eksperimental\TiO2_anatase.xy
+Wavelength preset: CuKa
+Custom wavelength: -
+Grid: 5.0-90.0 (points=1000)
+Shift correction bins: 0 (score=0.3783)
+Detected peaks: 5
+Use fingerprint: 1
+Use embedding: 1
+Rerank pool size: 3934
+Alpha requested (XRD vs Embedding): 0.5
+Alpha effective (XRD vs Embedding): 0.3
+
+Top candidates
+Rank CIF Score Formula SpaceGroup CrystalSystem
+1 1010942.cif 0.806120 TiO2 I4_1/amd tetragonal
+2 mp-390_TiO2.cif 0.791110 TiO2 I4_1/amd tetragonal
+3 1000476.cif 0.623770 FeF3 R-3c trigonal
+4 1008741.cif 0.612664 Nb2H0.0116Se4 P6_3/mmc hexagonal
+5 1008729.cif 0.598773 Na2Ca(PO3)4 P4/nbm tetragonal
+6 1000179.cif 0.591784 Na0.22Fe2F6 R-3c trigonal
+7 1010430.cif 0.587188 AlAsO4 P3_121 trigonal
+8 1008742.cif 0.581295 Nb2H0.14Se4 P6_3/mmc hexagonal
+9 1010918.cif 0.581138 Ca2S2O9 P3_221 trigonal
+10 1001001.cif 0.577255 Rb2Ge4O9 P-3c1 trigonal
+11 1000193.cif 0.575270 Fe3(OF4)2 C2/m monoclinic
+12 1010540.cif 0.573780 BrN P4/nmm tetragonal
+13 1004104.cif 0.573235 V8Bi1.624O16 I4/m tetragonal
+14 1011282.cif 0.572988 NaF Fm-3m cubic
+15 1011154.cif 0.568443 Sb2S3 Pnma orthorhombic
+16 1008465.cif 0.567118 K2PAu Cmcm orthorhombic
+17 1009009.cif 0.564803 GaAsO4 P3_121 trigonal
+18 1010931.cif 0.563929 Fe3C Pnma orthorhombic
+19 mp-30999_CuCl2.cif 0.558975 CuCl2 C2/m monoclinic
+20 1009025.cif 0.557577 Hf0.42Ti0.58Pb1O3 P4mm tetragonal

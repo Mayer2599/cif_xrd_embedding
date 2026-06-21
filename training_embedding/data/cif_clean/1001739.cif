@@ -1,0 +1,58 @@
+# generated using pymatgen
+data_Ca1.2Nd2.8Mn4O12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.48810000
+_cell_length_b   7.63370000
+_cell_length_c   5.39680000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.20000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca1.2Nd2.8Mn4O12
+_chemical_formula_sum   'Ca1.2 Nd2.8 Mn4 O12'
+_cell_volume   226.09490855
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ca2+  2.0
+  Nd3+  3.0
+  Mn3+  3.0
+  Mn3.60+  3.6
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca2+  Ca1  1  0.04210000  0.25000000  0.99160000  0.3
+  Nd3+  Ca1  1  0.04210000  0.25000000  0.99160000  0.7
+  Ca2+  Ca1  1  0.95790000  0.75000000  0.00840000  0.3
+  Nd3+  Ca1  1  0.95790000  0.75000000  0.00840000  0.7
+  Ca2+  Ca2  1  0.54410000  0.25000000  0.50670000  0.3
+  Nd3+  Ca2  1  0.54410000  0.25000000  0.50670000  0.7
+  Ca2+  Ca2  1  0.45590000  0.75000000  0.49330000  0.3
+  Nd3+  Ca2  1  0.45590000  0.75000000  0.49330000  0.7
+  Mn3+  Mn2  1  0.50000000  0.00000000  0.00000000  1.0
+  Mn3+  Mn2  1  0.50000000  0.50000000  0.00000000  1.0
+  Mn3.60+  Mn1  1  0.00000000  0.00000000  0.50000000  1.0
+  Mn3.60+  Mn1  1  0.00000000  0.50000000  0.50000000  1.0
+  O2-  O1  1  0.48370000  0.25000000  0.07560000  1.0
+  O2-  O1  1  0.51630000  0.75000000  0.92440000  1.0
+  O2-  O2  1  0.98390000  0.25000000  0.42400000  1.0
+  O2-  O2  1  0.01610000  0.75000000  0.57600000  1.0
+  O2-  O3  1  0.29180000  0.04120000  0.70910000  1.0
+  O2-  O3  1  0.70820000  0.54120000  0.29090000  1.0
+  O2-  O3  1  0.70820000  0.95880000  0.29090000  1.0
+  O2-  O3  1  0.29180000  0.45880000  0.70910000  1.0
+  O2-  O4  1  0.79670000  0.03800000  0.78200000  1.0
+  O2-  O4  1  0.20330000  0.53800000  0.21800000  1.0
+  O2-  O4  1  0.20330000  0.96200000  0.21800000  1.0
+  O2-  O4  1  0.79670000  0.46200000  0.78200000  1.0

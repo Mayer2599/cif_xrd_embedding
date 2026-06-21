@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_La6Ta3.54N12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.03990000
+_cell_length_b   4.03990000
+_cell_length_c   20.18500000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La6Ta3.54N12
+_chemical_formula_sum   'La6 Ta3.54 N12'
+_cell_volume   329.43518672
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La2  1  0.00000000  0.00000000  0.00000000  1.0
+  La  La2  1  0.50000000  0.50000000  0.50000000  1.0
+  La  La3  1  0.00000000  0.00000000  0.81957000  1.0
+  La  La3  1  0.00000000  0.00000000  0.18043000  1.0
+  La  La3  1  0.50000000  0.50000000  0.31957000  1.0
+  La  La3  1  0.50000000  0.50000000  0.68043000  1.0
+  Ta  Ta1  1  0.00000000  0.00000000  0.39934000  0.885
+  Ta  Ta1  1  0.00000000  0.00000000  0.60066000  0.885
+  Ta  Ta1  1  0.50000000  0.50000000  0.89934000  0.885
+  Ta  Ta1  1  0.50000000  0.50000000  0.10066000  0.885
+  N  N1  1  0.00000000  0.00000000  0.30300000  1.0
+  N  N1  1  0.00000000  0.00000000  0.69700000  1.0
+  N  N1  1  0.50000000  0.50000000  0.80300000  1.0
+  N  N1  1  0.50000000  0.50000000  0.19700000  1.0
+  N  N2  1  0.00000000  0.50000000  0.41320000  1.0
+  N  N2  1  0.50000000  0.00000000  0.41320000  1.0
+  N  N2  1  0.00000000  0.50000000  0.58680000  1.0
+  N  N2  1  0.50000000  0.00000000  0.58680000  1.0
+  N  N2  1  0.50000000  0.00000000  0.91320000  1.0
+  N  N2  1  0.00000000  0.50000000  0.91320000  1.0
+  N  N2  1  0.50000000  0.00000000  0.08680000  1.0
+  N  N2  1  0.00000000  0.50000000  0.08680000  1.0

@@ -1,0 +1,24 @@
+XRD file: result\\module3\\sample__structure\sample.xy
+Wavelength preset: CuKa
+Custom wavelength: -
+Grid: 5.0-90.0 (points=1000)
+Shift correction bins: 0 (score=0.5737)
+Detected peaks: 4
+Use fingerprint: 1
+Use embedding: 0
+Rerank pool size: 3934
+Alpha requested (XRD vs Embedding): 0.5
+Alpha effective (XRD vs Embedding): 0.5
+
+Top candidates
+Rank CIF Score Formula SpaceGroup CrystalSystem
+1 1011032.cif 0.838277 Fe3O4 Fd-3m cubic
+2 1011030.cif 0.776094 Cr2NiO4 Fd-3m cubic
+3 1001155.cif 0.775011 LiVCoO4 Fd-3m cubic
+4 1010369.cif 0.770747 Fe3O4 Fd-3m cubic
+5 1006116.cif 0.768542 Fe13.6Ni11.44O32 Fd-3m cubic
+6 1011084.cif 0.767694 Fe3O4 Fd-3m cubic
+7 1011278.cif 0.766557 ZnCr2O4 Fd-3m cubic
+8 1010370.cif 0.739546 Mn3Fe3O8 Fd-3m cubic
+9 1010371.cif 0.736635 Mn2FeO4 Fd-3m cubic
+10 1010131.cif 0.735142 Mn(FeO2)2 Fd-3m cubic

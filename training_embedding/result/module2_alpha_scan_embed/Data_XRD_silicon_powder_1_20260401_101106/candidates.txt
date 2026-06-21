@@ -1,0 +1,117 @@
+XRD file: C:/Users/COMPUTER/Documents/data_xrd/1a.Eksperimental/Data XRD silicon powder (1).xy
+Wavelength preset: CuKa
+Custom wavelength: -
+Grid: 5.0-90.0 (points=1000)
+Shift correction bins: 0 (score=0.4874)
+Detected peaks: 7
+Use fingerprint: 1
+Use embedding: 1
+Peak tol effective: 0.3500
+Peak min_match effective: 3
+Peak weight effective: 0.7000
+Rerank pool size: 3934
+Alpha requested (XRD vs Embedding): 0.95
+Alpha effective (XRD vs Embedding): 0.95
+
+Top candidates
+Rank CIF Score Formula SpaceGroup CrystalSystem
+1 1010991.cif 0.651421 CuCl F-43m cubic
+2 1011151.cif 0.641145 FeCu2SnS4 I-42m tetragonal
+3 1000043.cif 0.596958 CaF2 Fm-3m cubic
+4 1011233.cif 0.595618 Zn2.64Fe1.36S4 F-43m cubic
+5 1010589.cif 0.594045 Sm2O3 I2_13 cubic
+6 1011287.cif 0.593665 Eu2O3 I2_13 cubic
+7 1010340.cif 0.593564 Sm2O3 I2_13 cubic
+8 1010339.cif 0.593185 Eu2O3 I2_13 cubic
+9 1011288.cif 0.591463 Gd2O3 I2_13 cubic
+10 1010338.cif 0.588467 Gd2O3 I2_13 cubic
+11 1008194.cif 0.585362 Y4CdMo3O16 Pn-3n cubic
+12 1011301.cif 0.582843 AlP F-43m cubic
+13 1011232.cif 0.582762 Zn2.92Fe1.08S4 F-43m cubic
+14 1011289.cif 0.575135 Tb2O3 I2_13 cubic
+15 custom_Si_diamond.cif 0.574486 Si Fd-3m cubic
+16 1001651.cif 0.571707 La3NbO7 Pnma orthorhombic
+17 1010337.cif 0.570835 Tb2O3 I2_13 cubic
+18 1005035.cif 0.567255 Ba9(NbN6)2 P-1 triclinic
+19 1000381.cif 0.559508 Nb16Tl16O48.56 Fd-3m cubic
+20 1001073.cif 0.557641 Nd5Mo3O16 Pn-3n cubic
+21 1010382.cif 0.555961 Pb2O Pn-3m cubic
+22 1008430.cif 0.555248 Cs5SiAs3 Pnma orthorhombic
+23 1001254.cif 0.545699 Nd2Ge2O7 P-1 triclinic
+24 1000091.cif 0.544535 Ca20.284Lu9.716F70 I4/m tetragonal
+25 1011363.cif 0.543974 LiBr Fm-3m cubic
+26 1008148.cif 0.543064 CoSi2 Fm-3m cubic
+27 1011362.cif 0.540212 BaO Fm-3m cubic
+28 1010387.cif 0.539937 HCl Fm-3m cubic
+29 1001093.cif 0.536258 SnPbO3 Fd-3m cubic
+30 1008081.cif 0.532934 Na7Zr6F31 R-3 trigonal
+31 1001841.cif 0.530726 La3ReO8 P2_1 monoclinic
+32 1000346.cif 0.528245 V6Fe4(CuO8)3 P-1 triclinic
+33 1010656.cif 0.518798 U4S3 Pm-3m cubic
+34 1008429.cif 0.511759 Cs5SiP3 Pnma orthorhombic
+35 1010879.cif 0.511495 BHO2 Pnma orthorhombic
+36 1008431.cif 0.509616 Cs5GeP3 Pnma orthorhombic
+37 1001862.cif 0.509602 Rb5.994Na3Nb18P9O72 R32 trigonal
+38 1001691.cif 0.503620 Sr7.36Cu4Bi7.6632O21.928 C2/c monoclinic
+39 1001859.cif 0.500754 Cs5.994Ca1.512Nb18P9O72 R32 trigonal
+40 1004122.cif 0.500120 Gd11.208Bi20.792O48 I2_13 cubic
+41 1008432.cif 0.498285 Cs5GeAs3 Pnma orthorhombic
+42 1004152.cif 0.495072 V2Bi9ClO18 P2_1/m monoclinic
+43 1001638.cif 0.492862 Ba11Cu4Bi9O29 C2/m monoclinic
+44 1008185.cif 0.491384 La2TiO5 Pnma orthorhombic
+45 1008155.cif 0.491384 La2TiO5 Pnma orthorhombic
+46 1007008.cif 0.490966 SiP4N2O13 P-1 triclinic
+47 mp-6174_Mg2Al4Si5O18.cif 0.486522 Mg2Al4Si5O18 Cccm orthorhombic
+48 1011215.cif 0.484378 Bi4.5W1.6O16 I4_1/amd tetragonal
+49 1010279.cif 0.483507 Ce2O3 P321 trigonal
+50 1001626.cif 0.481250 Cd3PCl3 P-3 trigonal
+51 1010280.cif 0.480390 Pr2O3 P321 trigonal
+52 1000174.cif 0.474734 Fe2NF6 Pnma orthorhombic
+53 1001269.cif 0.470611 Ba2Ti3Nb4O18 P2_1/c monoclinic
+54 1001617.cif 0.469569 Cs3Mo4(P2O11)2 P2_1/c monoclinic
+55 1001802.cif 0.469527 Cd4Mo3WO16 I4_1/a tetragonal
+56 1010016.cif 0.469057 NaIO4 I4_1/a tetragonal
+57 1001750.cif 0.468850 Cd2MoWO8 I4_1/a tetragonal
+58 1001800.cif 0.468786 CdMoO4 I4_1/a tetragonal
+59 1000411.cif 0.467908 Ba2Cu5F14 C2/c monoclinic
+60 1000173.cif 0.467697 Cs8Nb16O39.9984F8.0016 Fd-3m cubic
+61 1000495.cif 0.467658 Cs8Nb16O39.9984F8.0016 Fd-3m cubic
+62 1007208.cif 0.467231 K7P6H2NO22 P1 triclinic
+63 1000375.cif 0.467091 Ba7Fe6(OF16)2 C2/m monoclinic
+64 1010942.cif 0.466630 TiO2 I4_1/amd tetragonal
+65 1008086.cif 0.465481 MgCrO4 C2/m monoclinic
+66 1001633.cif 0.464152 Sr4Cu2Hg0.545Bi0.5C0.955O9.72 P4/mmm tetragonal
+67 1001257.cif 0.463403 Dy5(ReO6)2 P2_1/m monoclinic
+68 1001583.cif 0.462782 Sr4Cu2Bi2CO11 Cmme orthorhombic
+69 1001325.cif 0.462226 Nb28.9Tl9.999O78 P6_3/mmc hexagonal
+70 1004103.cif 0.462161 Sr2.25Bi6.75O12.3012 R-3m trigonal
+71 1010634.cif 0.459540 VCu3S4 P-43m cubic
+72 1011219.cif 0.459304 VCu3S4 P-43m cubic
+73 1000278.cif 0.458013 Ba7Fe6CuF34 C2/m monoclinic
+74 1010105.cif 0.457160 As2O3 Fd-3m cubic
+75 1000158.cif 0.457069 MnCrF5 C2/c monoclinic
+76 1010004.cif 0.456358 Bi2O3 P2_1/c monoclinic
+77 1000399.cif 0.456307 Ba7Ga6(O9F8)2 C2/m monoclinic
+78 1010609.cif 0.456220 As2O3 Fd-3m cubic
+79 1006067.cif 0.454784 La3.6U2.4O12 R-3m trigonal
+80 1001722.cif 0.453676 LaTiNbO6 Pnma orthorhombic
+81 1001596.cif 0.453307 V2Cd(P2O7)2 P-1 triclinic
+82 1010596.cif 0.453174 KBrO3 R3m trigonal
+83 1010311.cif 0.452852 Bi2O3 Pn-3m cubic
+84 1010056.cif 0.452299 NiI2 R-3m trigonal
+85 1000135.cif 0.451006 Sr5Zr3F22 P2_12_12 orthorhombic
+86 1000383.cif 0.450852 Nb16Tl16O51.44 Fd-3m cubic
+87 1000384.cif 0.450801 Nb16Tl16O51.92 Fd-3m cubic
+88 1005051.cif 0.449594 Ba16Cu13N15 P2_1/c monoclinic
+89 1001727.cif 0.449424 CsKMo2P2O11 P2_1/c monoclinic
+90 1008744.cif 0.449282 CaGeO3 P-1 triclinic
+91 1001577.cif 0.449144 Sr7Cu4Bi3Pb(CO11)2 Cmme orthorhombic
+92 1001498.cif 0.447039 Rb6V6P6O31 Pnma orthorhombic
+93 1000289.cif 0.446860 NaSr2CrF8 P2_1/c monoclinic
+94 1010127.cif 0.446286 Cd3P2 Pn-3m cubic
+95 1000382.cif 0.446172 Nb16Tl16.0O50.168 Fd-3m cubic
+96 1007201.cif 0.445614 P6H26N7ClO19 P-1 triclinic
+97 1007030.cif 0.443284 Cr2Ag2O7 P-1 triclinic
+98 1000270.cif 0.443182 Tl4Mo5O17 P-1 triclinic
+99 1001130.cif 0.442685 K1.6Ti3.2Zn0.8O8 Cmc2_1 orthorhombic
+100 1008205.cif 0.442271 SbTeI C2/m monoclinic

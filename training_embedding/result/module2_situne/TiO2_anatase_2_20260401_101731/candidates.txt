@@ -1,0 +1,67 @@
+XRD file: C:/Users/COMPUTER/Documents/data_xrd/1a.Eksperimental/TiO2_anatase(2).xy
+Wavelength preset: CuKa
+Custom wavelength: -
+Grid: 5.0-90.0 (points=1000)
+Shift correction bins: 0 (score=0.3701)
+Detected peaks: 4
+Use fingerprint: 1
+Use embedding: 1
+Peak tol effective: 0.0800
+Peak min_match effective: 4
+Peak weight effective: 1.0000
+Rerank pool size: 3934
+Alpha requested (XRD vs Embedding): 0.5
+Alpha effective (XRD vs Embedding): 0.3
+
+Top candidates
+Rank CIF Score Formula SpaceGroup CrystalSystem
+1 mp-390_TiO2.cif 0.444444 TiO2 I4_1/amd tetragonal
+2 1008847.cif 0.400000 Re3Se4Br P2_1/c monoclinic
+3 1011010.cif 0.400000 NaBeSi3O8 Pnma orthorhombic
+4 1007220.cif 0.400000 K3Ag2(PO4)5 P-1 triclinic
+5 1008693.cif 0.400000 Li4Re6S11 Pccn orthorhombic
+6 1001581.cif 0.333333 Sr4Ce0.8Gd3.2Tl1Cu4Pb1O18 I4/mmm tetragonal
+7 1001580.cif 0.333333 Sr4Gd4TlCu4PbO18 I4/mmm tetragonal
+8 1009028.cif 0.333333 LiH15N5O3 Pna2_1 orthorhombic
+9 1010611.cif 0.333333 KClO4 Pnma orthorhombic
+10 1004000.cif 0.333333 H15W3C3S4N3 P-1 triclinic
+11 1010836.cif 0.307692 CaI2 P-3m1 trigonal
+12 1008730.cif 0.300000 CaP4(HO6)2 P2_1/c monoclinic
+13 1008697.cif 0.285714 Zr4.76Ti7.24O24 Pbcn orthorhombic
+14 1010520.cif 0.285714 GeS2 Fdd2 orthorhombic
+15 mp-945_NiPt.cif 0.285714 NiPt P4/mmm tetragonal
+16 1010375.cif 0.266667 FeCo2(CN)6 F-43m cubic
+17 1010358.cif 0.266667 FeCu2(CN)6 F-43m cubic
+18 1008316.cif 0.266667 CeSI Pbca orthorhombic
+19 1010373.cif 0.266667 FeNi2(CN)6 F-43m cubic
+20 1010637.cif 0.266667 Rb2PdBr6 Fm-3m cubic
+21 1001847.cif 0.266667 Ta6Ti1Tl1.9998O18 P-3m1 trigonal
+22 1001848.cif 0.266667 Ta6Ti1Tl1.9998O18 P-3m1 trigonal
+23 1010188.cif 0.260870 K2TeCl6 I4/mmm tetragonal
+24 1004034.cif 0.255319 K2InCl5O Pnma orthorhombic
+25 1004070.cif 0.255319 K2InH2Cl5O Pnma orthorhombic
+26 1010952.cif 0.250000 Tl2O3 I2_13 cubic
+27 1010340.cif 0.250000 Sm2O3 I2_13 cubic
+28 1010927.cif 0.250000 Tl2O3 I2_13 cubic
+29 1011029.cif 0.250000 NaNO3 R-3c trigonal
+30 1010218.cif 0.250000 Rb2TiCl6 Fm-3m cubic
+31 1008966.cif 0.250000 Cr2CoS4 Fd-3m cubic
+32 1011289.cif 0.250000 Tb2O3 I2_13 cubic
+33 1011325.cif 0.250000 BeO Fm-3m cubic
+34 1010589.cif 0.250000 Sm2O3 I2_13 cubic
+35 1010379.cif 0.250000 Pt(NCl3)2 Fm-3m cubic
+36 1010590.cif 0.250000 Dy2O3 I2_13 cubic
+37 1010337.cif 0.250000 Tb2O3 I2_13 cubic
+38 1010247.cif 0.250000 SNO4 P2_1/c monoclinic
+39 1010338.cif 0.250000 Gd2O3 I2_13 cubic
+40 1010339.cif 0.250000 Eu2O3 I2_13 cubic
+41 1010193.cif 0.250000 Rb2TiCl6 Fm-3m cubic
+42 1011288.cif 0.250000 Gd2O3 I2_13 cubic
+43 1010591.cif 0.250000 Ho2O3 I2_13 cubic
+44 1011287.cif 0.250000 Eu2O3 I2_13 cubic
+45 1010335.cif 0.250000 Ho2O3 I2_13 cubic
+46 1010336.cif 0.250000 Dy2O3 I2_13 cubic
+47 1004055.cif 0.235294 Ru(N3Cl)2 Fm-3m cubic
+48 mp-30999_CuCl2.cif 0.235294 CuCl2 C2/m monoclinic
+49 1008302.cif 0.235294 Cr10.4Cu8.8Sn5.6S31.2 Fd-3m cubic
+50 1001842.cif 0.235294 K4Nb6O17 Pna2_1 orthorhombic

@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_MnCoSi
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.81900000
+_cell_length_b   3.69100000
+_cell_length_c   6.85300000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MnCoSi
+_chemical_formula_sum   'Mn4 Co4 Si4'
+_cell_volume   147.18824744
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Mn0+  0.0
+  Co0+  0.0
+  Si0+  0.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn0+  Mn1  1  0.00680000  0.25000000  0.18060000  1.0
+  Mn0+  Mn1  1  0.50680000  0.25000000  0.31940000  1.0
+  Mn0+  Mn1  1  0.99320000  0.75000000  0.81940000  1.0
+  Mn0+  Mn1  1  0.49320000  0.75000000  0.68060000  1.0
+  Co0+  Co1  1  0.13720000  0.25000000  0.55260000  1.0
+  Co0+  Co1  1  0.63720000  0.25000000  0.94740000  1.0
+  Co0+  Co1  1  0.86280000  0.75000000  0.44740000  1.0
+  Co0+  Co1  1  0.36280000  0.75000000  0.05260000  1.0
+  Si0+  Si1  1  0.74930000  0.25000000  0.61810000  1.0
+  Si0+  Si1  1  0.24930000  0.25000000  0.88190000  1.0
+  Si0+  Si1  1  0.25070000  0.75000000  0.38190000  1.0
+  Si0+  Si1  1  0.75070000  0.75000000  0.11810000  1.0

@@ -1,0 +1,33 @@
+XRD file: c:\Users\COMPUTER\Documents\data_xrd\1a.Eksperimental\TiO2_anatase.xy
+Wavelength preset: CuKa
+Custom wavelength: -
+Grid: 5.0-90.0 (points=1000)
+Shift correction bins: 0 (score=0.3783)
+Detected peaks: 5
+Use fingerprint: 1
+Use embedding: 1
+Rerank pool size: 2640
+Alpha (XRD vs Embedding): 0.5
+
+Top candidates
+Rank CIF Score Formula SpaceGroup CrystalSystem
+1 1000476.cif 0.585155 FeF3 R-3c trigonal
+2 1008741.cif 0.566607 Nb2H0.0116Se4 P6_3/mmc hexagonal
+3 1000179.cif 0.553057 Na0.22Fe2F6 R-3c trigonal
+4 1011062.cif 0.547449   
+5 1010430.cif 0.545405 AlAsO4 P3_121 trigonal
+6 1008742.cif 0.535545 Nb2H0.14Se4 P6_3/mmc hexagonal
+7 1000193.cif 0.534850 Fe3(OF4)2 C2/m monoclinic
+8 1011154.cif 0.533531 Sb2S3 Pnma orthorhombic
+9 1001001.cif 0.531851 Rb2Ge4O9 P-3c1 trigonal
+10 1004104.cif 0.531434 V8Bi1.624O16 I4/m tetragonal
+11 1009009.cif 0.526017 GaAsO4 P3_121 trigonal
+12 1008465.cif 0.525673 K2PAu Cmcm orthorhombic
+13 1010540.cif 0.523033 BrN P4/nmm tetragonal
+14 1010214.cif 0.519531 NaClO4 Cmcm orthorhombic
+15 1010931.cif 0.515959 Fe3C Pnma orthorhombic
+16 1010309.cif 0.515937 FeClO Pmmn orthorhombic
+17 mp-30999_CuCl2.cif 0.514635 CuCl2 C2/m monoclinic
+18 1009025.cif 0.513977 Hf0.42Ti0.58Pb1O3 P4mm tetragonal
+19 1011072.cif 0.512673 Be2Al2Si2HO10 P2_1/c monoclinic
+20 1000419.cif 0.512339 NaAlCdF6 Pnma orthorhombic

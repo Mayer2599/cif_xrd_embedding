@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_Ba2Ca0.27Y0.73Co0.3Cu2.7O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.86460000
+_cell_length_b   3.86460000
+_cell_length_c   11.72570000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2Ca0.27Y0.73Co0.3Cu2.7O7
+_chemical_formula_sum   'Ba2 Ca0.27 Y0.73 Co0.3 Cu2.7 O7'
+_cell_volume   175.12489089
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Ca2+  2.0
+  Y3+  3.0
+  Co2+  2.0
+  Cu2.47+  2.47
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba1  1  0.50000000  0.50000000  0.19030000  1.0
+  Ba2+  Ba1  1  0.50000000  0.50000000  0.80970000  1.0
+  Ca2+  Ca1  1  0.50000000  0.50000000  0.50000000  0.27
+  Y3+  Ca1  1  0.50000000  0.50000000  0.50000000  0.73
+  Co2+  Co1  1  0.00000000  0.00000000  0.00000000  0.3
+  Cu2.47+  Co1  1  0.00000000  0.00000000  0.00000000  0.7
+  Cu2.47+  Cu2  1  0.00000000  0.00000000  0.36000000  1.0
+  Cu2.47+  Cu2  1  0.00000000  0.00000000  0.64000000  1.0
+  O2-  O1  1  0.00000000  0.50000000  0.37620000  1.0
+  O2-  O1  1  0.50000000  0.00000000  0.37620000  1.0
+  O2-  O1  1  0.00000000  0.50000000  0.62380000  1.0
+  O2-  O1  1  0.50000000  0.00000000  0.62380000  1.0
+  O2-  O2  1  0.00000000  0.00000000  0.15360000  1.0
+  O2-  O2  1  0.00000000  0.00000000  0.84640000  1.0
+  O2-  O3  1  0.06200000  0.50000000  0.00000000  0.25
+  O2-  O3  1  0.93800000  0.50000000  0.00000000  0.25
+  O2-  O3  1  0.50000000  0.06200000  0.00000000  0.25
+  O2-  O3  1  0.50000000  0.93800000  0.00000000  0.25

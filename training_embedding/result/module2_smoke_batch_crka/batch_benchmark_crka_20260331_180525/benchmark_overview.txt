@@ -1,0 +1,23 @@
+Module 2 Batch Benchmark
+========================
+
+Batch dir: C:\Users\COMPUTER\Documents\AI_XRD_APP\output\module2_smoke_batch_mode
+Benchmark dir: C:\Users\COMPUTER\Documents\AI_XRD_APP\result\module2_smoke_batch_crka\batch_benchmark_crka_20260331_180525
+Target map: C:\Users\COMPUTER\Documents\AI_XRD_APP\output\module2_smoke_batch_mode\target_map.csv
+Wavelength preset: CrKa
+Custom wavelength: -
+Auto-detect wavelength: 0
+Total files: 3
+Successful files: 2
+Error files: 1
+Missing target files: 0
+Evaluated files: 2
+Found target files: 0
+Target found rate: 0.0000
+Mean target rank: -
+Median target rank: -
+
+Hit@K
+- hit@1: 0/2 (0.0000)
+- hit@3: 0/2 (0.0000)
+- hit@5: 0/2 (0.0000)

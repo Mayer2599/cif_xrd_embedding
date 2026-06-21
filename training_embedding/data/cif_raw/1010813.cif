@@ -1,0 +1,45 @@
+#------------------------------------------------------------------------------
+#$Date: 2012-02-28 14:14:52 +0200 (Tue, 28 Feb 2012) $
+#$Revision: 35911 $
+#$URL: file:///home/coder/svn-repositories/_RELOADED_COD/cod-reloaded/cif/1/01/08/1010813.cif $
+#------------------------------------------------------------------------------
+#
+# This file is available in the Crystallography Open Database (COD),
+# http://www.crystallography.net/
+#
+# All data on this site have been placed in the public domain by the
+# contributors.
+#
+data_1010813
+_chemical_name_systematic          'Dipotassium cadmium hexanitroniccolate'
+_chemical_formula_structural       'K2 Cd (Ni (N O2)6)'
+_chemical_formula_sum              'Cd K2 N6 Ni O12'
+_publ_section_title
+;
+Nichelnitriti misti di metalli monovalenti e bivalenti - Nota II
+;
+loop_
+_publ_author_name
+  'Ferrari, A'
+  'Colla, C'
+_journal_name_full                 'Gazzetta Chimica Italiana'
+_journal_coden_ASTM                GCITA9
+_journal_volume                    65
+_journal_year                      1935
+_journal_page_first                809
+_journal_page_last                 818
+_cell_length_a                     10.28
+_cell_length_b                     10.28
+_cell_length_c                     10.28
+_cell_angle_alpha                  90
+_cell_angle_beta                   90
+_cell_angle_gamma                  90
+_cell_volume                       1086.4
+_cell_formula_units_Z              0
+loop_
+_atom_site_label
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+? ? ? ?
+_cod_database_code 1010813

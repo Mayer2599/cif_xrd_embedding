@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_La4Ti2.016Cu1.984O12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.62620000
+_cell_length_b   7.83960000
+_cell_length_c   5.57020000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La4Ti2.016Cu1.984O12
+_chemical_formula_sum   'La4 Ti2.016 Cu1.984 O12'
+_cell_volume   245.68568882
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  La3+  3.0
+  Ti4+  4.0
+  Cu2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La3+  La1  1  0.03870000  0.25000000  0.99030000  1.0
+  La3+  La1  1  0.53870000  0.25000000  0.50970000  1.0
+  La3+  La1  1  0.96130000  0.75000000  0.00970000  1.0
+  La3+  La1  1  0.46130000  0.75000000  0.49030000  1.0
+  Ti4+  Ti1  1  0.00000000  0.00000000  0.50000000  0.504
+  Cu2+  Ti1  1  0.00000000  0.00000000  0.50000000  0.496
+  Ti4+  Ti1  1  0.50000000  0.50000000  0.00000000  0.504
+  Cu2+  Ti1  1  0.50000000  0.50000000  0.00000000  0.496
+  Ti4+  Ti1  1  0.00000000  0.50000000  0.50000000  0.504
+  Cu2+  Ti1  1  0.00000000  0.50000000  0.50000000  0.496
+  Ti4+  Ti1  1  0.50000000  0.00000000  0.00000000  0.504
+  Cu2+  Ti1  1  0.50000000  0.00000000  0.00000000  0.496
+  O2-  O1  1  0.48300000  0.25000000  0.07590000  1.0
+  O2-  O1  1  0.98300000  0.25000000  0.42410000  1.0
+  O2-  O1  1  0.51700000  0.75000000  0.92410000  1.0
+  O2-  O1  1  0.01700000  0.75000000  0.57590000  1.0
+  O2-  O2  1  0.28910000  0.04000000  0.71160000  1.0
+  O2-  O2  1  0.78910000  0.46000000  0.78840000  1.0
+  O2-  O2  1  0.71090000  0.54000000  0.28840000  1.0
+  O2-  O2  1  0.21090000  0.96000000  0.21160000  1.0
+  O2-  O2  1  0.71090000  0.96000000  0.28840000  1.0
+  O2-  O2  1  0.21090000  0.54000000  0.21160000  1.0
+  O2-  O2  1  0.28910000  0.46000000  0.71160000  1.0
+  O2-  O2  1  0.78910000  0.04000000  0.78840000  1.0

@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Pt2PbO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.11610000
+_cell_length_b   6.65040000
+_cell_length_c   5.55020000
+_cell_angle_alpha   97.17800000
+_cell_angle_beta   108.80300000
+_cell_angle_gamma   115.24100000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Pt2PbO4
+_chemical_formula_sum   'Pt4 Pb2 O8'
+_cell_volume   183.99969924
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Pt2+  2.0
+  Pt3+  3.0
+  Pt4+  4.0
+  Pb2+  2.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pt2+  Pt2  1  0.50000000  0.00000000  0.50000000  1.0
+  Pt3+  Pt1  1  0.00000000  0.50000000  0.50000000  1.0
+  Pt3+  Pt3  1  0.00000000  0.50000000  0.00000000  1.0
+  Pt4+  Pt4  1  0.50000000  0.50000000  0.50000000  1.0
+  Pb2+  Pb1  1  0.75000000  0.86090000  0.14300000  1.0
+  Pb2+  Pb1  1  0.25000000  0.13910000  0.85700000  1.0
+  O2-  O1  1  0.59800000  0.28200000  0.35000000  1.0
+  O2-  O1  1  0.40200000  0.71800000  0.65000000  1.0
+  O2-  O2  1  0.33600000  0.50000000  0.12000000  1.0
+  O2-  O2  1  0.66400000  0.50000000  0.88000000  1.0
+  O2-  O3  1  0.16300000  0.85000000  0.17600000  1.0
+  O2-  O3  1  0.83700000  0.15000000  0.82400000  1.0
+  O2-  O4  1  0.12700000  0.27400000  0.48100000  1.0
+  O2-  O4  1  0.87300000  0.72600000  0.51900000  1.0

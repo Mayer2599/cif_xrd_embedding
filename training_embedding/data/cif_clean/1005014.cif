@@ -1,0 +1,57 @@
+# generated using pymatgen
+data_Na3WNO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.24810000
+_cell_length_b   6.27280000
+_cell_length_c   5.64930000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na3WNO3
+_chemical_formula_sum   'Na6 W2 N2 O6'
+_cell_volume   256.85040537
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Na+  1.0
+  W6+  6.0
+  N3-  -3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na+  Na1  1  0.50000000  0.84200000  0.98000000  1.0
+  Na+  Na1  1  0.00000000  0.15800000  0.48000000  1.0
+  Na+  Na2  1  0.24560000  0.33260000  0.97580000  1.0
+  Na+  Na2  1  0.75440000  0.33260000  0.97580000  1.0
+  Na+  Na2  1  0.25440000  0.66740000  0.47580000  1.0
+  Na+  Na2  1  0.74560000  0.66740000  0.47580000  1.0
+  W6+  W1  1  0.00000000  0.82800000  0.00000000  1.0
+  W6+  W1  1  0.50000000  0.17200000  0.50000000  1.0
+  N3-  N1  1  0.00000000  0.10210000  0.89600000  0.25
+  O2-  N1  1  0.00000000  0.10210000  0.89600000  0.75
+  N3-  N1  1  0.50000000  0.89790000  0.39600000  0.25
+  O2-  N1  1  0.50000000  0.89790000  0.39600000  0.75
+  N3-  N2  1  0.50000000  0.17520000  0.81390000  0.25
+  O2-  N2  1  0.50000000  0.17520000  0.81390000  0.75
+  N3-  N2  1  0.00000000  0.82480000  0.31390000  0.25
+  O2-  N2  1  0.00000000  0.82480000  0.31390000  0.75
+  N3-  N3  1  0.20540000  0.69190000  0.89880000  0.25
+  O2-  N3  1  0.20540000  0.69190000  0.89880000  0.75
+  N3-  N3  1  0.79460000  0.69190000  0.89880000  0.25
+  O2-  N3  1  0.79460000  0.69190000  0.89880000  0.75
+  N3-  N3  1  0.29460000  0.30810000  0.39880000  0.25
+  O2-  N3  1  0.29460000  0.30810000  0.39880000  0.75
+  N3-  N3  1  0.70540000  0.30810000  0.39880000  0.25
+  O2-  N3  1  0.70540000  0.30810000  0.39880000  0.75

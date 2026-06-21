@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ba2.11Y0.89Cu3O6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.87150000
+_cell_length_b   3.87150000
+_cell_length_c   11.73800000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2.11Y0.89Cu3O6
+_chemical_formula_sum   'Ba2.11 Y0.89 Cu3 O6'
+_cell_volume   175.93515679
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Ba2+  2.0
+  Y3+  3.0
+  Cu1.70+  1.7
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba2+  Ba1  1  0.50000000  0.50000000  0.19210000  1.0
+  Ba2+  Ba1  1  0.50000000  0.50000000  0.80790000  1.0
+  Ba2+  Ba2  1  0.50000000  0.50000000  0.50000000  0.11
+  Y3+  Ba2  1  0.50000000  0.50000000  0.50000000  0.89
+  Cu1.70+  Cu1  1  0.00000000  0.00000000  0.00000000  1.0
+  Cu1.70+  Cu2  1  0.00000000  0.00000000  0.36050000  1.0
+  Cu1.70+  Cu2  1  0.00000000  0.00000000  0.63950000  1.0
+  O2-  O1  1  0.00000000  0.00000000  0.15400000  1.0
+  O2-  O1  1  0.00000000  0.00000000  0.84600000  1.0
+  O2-  O2  1  0.50000000  0.00000000  0.37940000  1.0
+  O2-  O2  1  0.00000000  0.50000000  0.37940000  1.0
+  O2-  O2  1  0.50000000  0.00000000  0.62060000  1.0
+  O2-  O2  1  0.00000000  0.50000000  0.62060000  1.0

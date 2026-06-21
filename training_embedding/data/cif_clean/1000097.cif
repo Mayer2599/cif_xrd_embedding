@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_CdNF3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.17910000
+_cell_length_b   8.87860000
+_cell_length_c   6.16550000
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000000
+_cell_angle_gamma   90.00000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CdNF3
+_chemical_formula_sum   'Cd4 N4 F12'
+_cell_volume   338.25016439
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Cd2+  2.0
+  N3-  -3.0
+  F-  -1.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd2+  Cd1  1  0.00000000  0.00000000  0.00000000  1.0
+  Cd2+  Cd1  1  0.50000000  0.50000000  0.50000000  1.0
+  Cd2+  Cd1  1  0.00000000  0.50000000  0.00000000  1.0
+  Cd2+  Cd1  1  0.50000000  0.00000000  0.50000000  1.0
+  N3-  N1  1  0.50000000  0.25000000  0.00000000  1.0
+  N3-  N1  1  0.00000000  0.25000000  0.50000000  1.0
+  N3-  N1  1  0.50000000  0.75000000  0.00000000  1.0
+  N3-  N1  1  0.00000000  0.75000000  0.50000000  1.0
+  F-  F1  1  0.28480000  0.02160000  0.78510000  1.0
+  F-  F1  1  0.78480000  0.47840000  0.71490000  1.0
+  F-  F1  1  0.71520000  0.52160000  0.21490000  1.0
+  F-  F1  1  0.21520000  0.97840000  0.28510000  1.0
+  F-  F1  1  0.71520000  0.97840000  0.21490000  1.0
+  F-  F1  1  0.21520000  0.52160000  0.28510000  1.0
+  F-  F1  1  0.28480000  0.47840000  0.78510000  1.0
+  F-  F1  1  0.78480000  0.02160000  0.71490000  1.0
+  F-  F2  1  0.98700000  0.25000000  0.03880000  1.0
+  F-  F2  1  0.48700000  0.25000000  0.46120000  1.0
+  F-  F2  1  0.01300000  0.75000000  0.96120000  1.0
+  F-  F2  1  0.51300000  0.75000000  0.53880000  1.0

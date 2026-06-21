@@ -1,0 +1,6 @@
+rank,cif,score,formula,spacegroup,crystal_system
+1,mp-390_TiO2.cif,0.6315942957686597,TiO2,I4_1/amd,tetragonal
+2,1010942.cif,0.62631820382034,TiO2,I4_1/amd,tetragonal
+3,1011062.cif,0.5284666831732092,,,
+4,1000476.cif,0.48861580516827313,FeF3,R-3c,trigonal
+5,1010309.cif,0.4773984146513915,FeClO,Pmmn,orthorhombic

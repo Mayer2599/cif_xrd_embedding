@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Sr0.705Bi2.295O3.334
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.75000000
+_cell_length_b   9.75000000
+_cell_length_c   9.75000000
+_cell_angle_alpha   23.49000000
+_cell_angle_beta   23.49000000
+_cell_angle_gamma   23.49000000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr0.705Bi2.295O3.334
+_chemical_formula_sum   'Sr0.705 Bi2.295 O3.334'
+_cell_volume   129.31020005
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_type_symbol
+ _atom_type_oxidation_number
+  Sr2+  2.0
+  Bi3+  3.0
+  O2-  -2.0
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr2+  Sr1  1  0.00000000  0.00000000  0.00000000  0.705
+  Bi3+  Sr1  1  0.00000000  0.00000000  0.00000000  0.295
+  Bi3+  Bi2  1  0.22397000  0.22397000  0.22397000  1.0
+  Bi3+  Bi2  1  0.77603000  0.77603000  0.77603000  1.0
+  O2-  O1  1  0.29459000  0.29459000  0.29459000  1.0
+  O2-  O1  1  0.70541000  0.70541000  0.70541000  1.0
+  O2-  O2  1  0.09907000  0.09907000  0.09907000  0.667
+  O2-  O2  1  0.90093000  0.90093000  0.90093000  0.667
